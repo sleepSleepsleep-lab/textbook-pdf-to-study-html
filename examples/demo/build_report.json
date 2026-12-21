@@ -1,0 +1,524 @@
+{
+  "schema": 1,
+  "tool": "textbook-pdf-to-study-html",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-21T20:18:21Z",
+  "manifest": "manifest.json",
+  "output_dir": {
+    "path": "site",
+    "source": "manifest.output_dir（相对路径按 manifest 所在目录解析）"
+  },
+  "settings": {
+    "strict": true,
+    "allow_missing_review": false,
+    "runtime_math_requested": false,
+    "require_prerender": false,
+    "node_override_supplied": false,
+    "output_dir_source": "manifest.output_dir（相对路径按 manifest 所在目录解析）"
+  },
+  "book": {
+    "title": "向量、矩阵与特征值：线性代数合成演示",
+    "short_title": "线性代数演示",
+    "author": "合成演示作者",
+    "edition": "2026 教学示例版",
+    "language": "zh-CN",
+    "has_usage_note": true,
+    "has_source_note": true,
+    "notation_count": 3,
+    "macro_count": 2
+  },
+  "math": {
+    "mode": "prerender",
+    "reason": "使用 PATH 中的 Node.js 在构建时预渲染公式",
+    "node": "node.EXE",
+    "node_version": "v22.23.2",
+    "fallback": false,
+    "forced": false,
+    "katex_version": "0.16.11",
+    "unique_formulas": 240,
+    "occurrences": 469,
+    "has_math_pages": 7,
+    "pages": [
+      {
+        "file": "index.html",
+        "occurrences": 3,
+        "unique_formulas": 3,
+        "has_math": true
+      },
+      {
+        "file": "u1-1-vectors.html",
+        "occurrences": 105,
+        "unique_formulas": 69,
+        "has_math": true
+      },
+      {
+        "file": "u1-2a-matrix.html",
+        "occurrences": 46,
+        "unique_formulas": 30,
+        "has_math": true
+      },
+      {
+        "file": "u1-2b-inverse.html",
+        "occurrences": 57,
+        "unique_formulas": 38,
+        "has_math": true
+      },
+      {
+        "file": "u1-review.html",
+        "occurrences": 41,
+        "unique_formulas": 15,
+        "has_math": true
+      },
+      {
+        "file": "u2-1-eigen.html",
+        "occurrences": 141,
+        "unique_formulas": 76,
+        "has_math": true
+      },
+      {
+        "file": "u-app-least-squares.html",
+        "occurrences": 76,
+        "unique_formulas": 42,
+        "has_math": true
+      }
+    ],
+    "limits": [
+      "公式由 KaTeX 在构建时预渲染；页面运行时不加载 KaTeX 脚本，但换行、字号缩放和窄屏表现仍需浏览器实测。",
+      "预渲染通过只证明 TeX 可被 KaTeX 排版，不证明公式、答案或推导在数学上正确。"
+    ]
+  },
+  "chapters": [
+    {
+      "id": "ch1",
+      "label": "第 1 章",
+      "title": "向量、矩阵与线性方程组",
+      "review_required": true,
+      "unit_ids": [
+        "u1-1",
+        "u1-2a",
+        "u1-2b",
+        "u1-review"
+      ]
+    },
+    {
+      "id": "ch2",
+      "label": "第 2 章",
+      "title": "特征值与对角化",
+      "review_required": false,
+      "unit_ids": [
+        "u2-1"
+      ]
+    }
+  ],
+  "unassigned_unit_ids": [
+    "u-app"
+  ],
+  "units": [
+    {
+      "id": "u1-1",
+      "kind": "section",
+      "number": "1.1",
+      "title": "向量与线性组合",
+      "file": "u1-1-vectors.html",
+      "chapter_id": "ch1",
+      "source_file": "units/u1-1.json",
+      "sections": [
+        {
+          "number": "1.1",
+          "title": "向量与线性组合",
+          "printed_pages": "3-5",
+          "pdf_pages": "4-6"
+        }
+      ],
+      "printed_pages": "3-5",
+      "pdf_pages": "4-6",
+      "estimated_minutes": 20,
+      "part": null,
+      "parts": null,
+      "no_exercises": false,
+      "block_count": 7,
+      "block_kinds": {
+        "text": 1,
+        "definition": 1,
+        "example": 1,
+        "check": 1,
+        "exercise": 1,
+        "quiz": 1,
+        "extension": 1
+      },
+      "item_count": 6,
+      "item_types": {
+        "choice": 2,
+        "judge": 1,
+        "fill": 1,
+        "calc": 1,
+        "proof": 1
+      },
+      "review_roles": [],
+      "math": {
+        "occurrences": 105,
+        "unique_formulas": 69,
+        "has_math": true
+      },
+      "images": [
+        {
+          "alt": "单位正方形在线性变换下变成平行四边形的网格图",
+          "mime": "image/png",
+          "bytes": 26401,
+          "origin": "file",
+          "source": "assets/matrix-transform.png"
+        },
+        {
+          "alt": "向量 u 与 v 张成的平行四边形及其对角线 u+v 的示意图",
+          "mime": "image/svg+xml",
+          "bytes": 1936,
+          "origin": "file",
+          "source": "assets/vector-grid.svg"
+        }
+      ],
+      "html_bytes": 452552,
+      "warning_codes": []
+    },
+    {
+      "id": "u1-2a",
+      "kind": "split",
+      "number": "1.2（上）",
+      "title": "矩阵运算（上）",
+      "file": "u1-2a-matrix.html",
+      "chapter_id": "ch1",
+      "source_file": "units/u1-2a.json",
+      "sections": [
+        {
+          "number": "1.2",
+          "title": "矩阵运算与逆矩阵",
+          "printed_pages": "6-7",
+          "pdf_pages": "7-8"
+        }
+      ],
+      "printed_pages": "6-7",
+      "pdf_pages": "7-8",
+      "estimated_minutes": 18,
+      "part": 1,
+      "parts": 2,
+      "no_exercises": false,
+      "block_count": 4,
+      "block_kinds": {
+        "text": 1,
+        "definition": 1,
+        "example": 1,
+        "check": 1
+      },
+      "item_count": 2,
+      "item_types": {
+        "judge": 1,
+        "fill": 1
+      },
+      "review_roles": [],
+      "math": {
+        "occurrences": 46,
+        "unique_formulas": 30,
+        "has_math": true
+      },
+      "images": [],
+      "html_bytes": 348124,
+      "warning_codes": []
+    },
+    {
+      "id": "u1-2b",
+      "kind": "split",
+      "number": "1.2（下）",
+      "title": "矩阵运算（下）",
+      "file": "u1-2b-inverse.html",
+      "chapter_id": "ch1",
+      "source_file": "units/u1-2b.json",
+      "sections": [
+        {
+          "number": "1.2",
+          "title": "矩阵运算与逆矩阵",
+          "printed_pages": "6-7",
+          "pdf_pages": "7-8"
+        }
+      ],
+      "printed_pages": "7-8",
+      "pdf_pages": "8-9",
+      "estimated_minutes": 20,
+      "part": 2,
+      "parts": 2,
+      "no_exercises": false,
+      "block_count": 6,
+      "block_kinds": {
+        "text": 1,
+        "theorem": 1,
+        "proof": 1,
+        "check": 1,
+        "exercise": 1,
+        "quiz": 1
+      },
+      "item_count": 6,
+      "item_types": {
+        "choice": 2,
+        "judge": 1,
+        "fill": 1,
+        "calc": 1,
+        "thinking": 1
+      },
+      "review_roles": [],
+      "math": {
+        "occurrences": 57,
+        "unique_formulas": 38,
+        "has_math": true
+      },
+      "images": [],
+      "html_bytes": 358677,
+      "warning_codes": []
+    },
+    {
+      "id": "u1-review",
+      "kind": "chapter-review",
+      "number": "复习 1",
+      "title": "第 1 章章末复习",
+      "file": "u1-review.html",
+      "chapter_id": "ch1",
+      "source_file": "units/u1-review.json",
+      "sections": [
+        {
+          "number": "1.1",
+          "title": "向量与线性组合",
+          "printed_pages": "3-5",
+          "pdf_pages": "4-6"
+        },
+        {
+          "number": "1.2",
+          "title": "矩阵运算与逆矩阵",
+          "printed_pages": "6-7",
+          "pdf_pages": "7-8"
+        }
+      ],
+      "printed_pages": "8-9",
+      "pdf_pages": "9-10",
+      "estimated_minutes": 25,
+      "part": null,
+      "parts": null,
+      "no_exercises": false,
+      "block_count": 4,
+      "block_kinds": {
+        "note": 1,
+        "warning": 1,
+        "summary": 1,
+        "quiz": 1
+      },
+      "item_count": 2,
+      "item_types": {
+        "choice": 2
+      },
+      "review_roles": [
+        "knowledge-map",
+        "pitfalls",
+        "quiz",
+        "checklist"
+      ],
+      "math": {
+        "occurrences": 41,
+        "unique_formulas": 15,
+        "has_math": true
+      },
+      "images": [],
+      "html_bytes": 308957,
+      "warning_codes": []
+    },
+    {
+      "id": "u2-1",
+      "kind": "merged",
+      "number": "2.1",
+      "title": "特征值、特征向量与对角化",
+      "file": "u2-1-eigen.html",
+      "chapter_id": "ch2",
+      "source_file": "units/u2-1.json",
+      "sections": [
+        {
+          "number": "2.1",
+          "title": "特征值与特征向量",
+          "printed_pages": "12-14",
+          "pdf_pages": "15-17"
+        },
+        {
+          "number": "2.2",
+          "title": "矩阵对角化",
+          "printed_pages": "15-17",
+          "pdf_pages": "18-20"
+        }
+      ],
+      "printed_pages": "12-17",
+      "pdf_pages": "15-20",
+      "estimated_minutes": 35,
+      "part": null,
+      "parts": null,
+      "no_exercises": false,
+      "block_count": 13,
+      "block_kinds": {
+        "part": 2,
+        "text": 1,
+        "definition": 1,
+        "theorem": 1,
+        "example": 1,
+        "proof": 1,
+        "check": 2,
+        "exercise": 1,
+        "quiz": 2,
+        "extension": 1
+      },
+      "item_count": 10,
+      "item_types": {
+        "choice": 4,
+        "judge": 2,
+        "fill": 2,
+        "calc": 1,
+        "proof": 1
+      },
+      "review_roles": [],
+      "math": {
+        "occurrences": 141,
+        "unique_formulas": 76,
+        "has_math": true
+      },
+      "images": [],
+      "html_bytes": 427338,
+      "warning_codes": []
+    },
+    {
+      "id": "u-app",
+      "kind": "section",
+      "number": "附录 A",
+      "title": "最小二乘与投影（编者拓展）",
+      "file": "u-app-least-squares.html",
+      "chapter_id": null,
+      "source_file": "units/u-app.json",
+      "sections": [
+        {
+          "number": "A.1",
+          "title": "正交投影与最小二乘",
+          "printed_pages": "A-1",
+          "pdf_pages": "21"
+        }
+      ],
+      "printed_pages": "A-1",
+      "pdf_pages": "21",
+      "estimated_minutes": 15,
+      "part": null,
+      "parts": null,
+      "no_exercises": false,
+      "block_count": 7,
+      "block_kinds": {
+        "text": 1,
+        "note": 1,
+        "check": 1,
+        "exercise": 1,
+        "quiz": 1,
+        "custom": 1,
+        "extension": 1
+      },
+      "item_count": 6,
+      "item_types": {
+        "choice": 3,
+        "fill": 1,
+        "calc": 1,
+        "proof": 1
+      },
+      "review_roles": [],
+      "math": {
+        "occurrences": 76,
+        "unique_formulas": 42,
+        "has_math": true
+      },
+      "images": [],
+      "html_bytes": 376947,
+      "warning_codes": []
+    }
+  ],
+  "images": {
+    "count": 3,
+    "bytes": 28577,
+    "by_mime": {
+      "image/svg+xml": 2,
+      "image/png": 1
+    },
+    "by_origin": {
+      "data": 1,
+      "file": 2
+    }
+  },
+  "index": {
+    "file": "index.html",
+    "title": "向量、矩阵与特征值：线性代数合成演示",
+    "bytes": 279223,
+    "has_math": true,
+    "occurrences": 3,
+    "unique_formulas": 3,
+    "images": [
+      {
+        "alt": "绿色对勾标记",
+        "mime": "image/svg+xml",
+        "bytes": 240,
+        "origin": "data"
+      }
+    ]
+  },
+  "warnings": [],
+  "warning_count": 0,
+  "extra_html": [],
+  "checks": [
+    {
+      "name": "manifest.model",
+      "ok": true,
+      "detail": "manifest 与 6 个学习单元通过结构和范围校验；质量警告 0 条。"
+    },
+    {
+      "name": "html.document",
+      "ok": true,
+      "detail": "7 个页面可解析，doctype、标题、语言与根属性一致。"
+    },
+    {
+      "name": "html.ids_and_links",
+      "ok": true,
+      "detail": "243 个 id 唯一；90 个 href 通过检查（页面内片段 55，外部 0）。"
+    },
+    {
+      "name": "html.images",
+      "ok": true,
+      "detail": "3 个 <img> 均为规范 data:image，且 alt 非空。"
+    },
+    {
+      "name": "html.inline_assets",
+      "ok": true,
+      "detail": "21 个内联样式块与 7 个内联脚本均为受信任的固定资产，不含外部或非预期资源。"
+    },
+    {
+      "name": "html.css_urls",
+      "ok": true,
+      "detail": "4 个 CSS 局部 #片段引用均已解析；内嵌 data:image 与 KaTeX data:font 字体 URL 通过白名单。"
+    },
+    {
+      "name": "html.math",
+      "ok": true,
+      "detail": "prerender 模式：共 469 个 .katex 元素；预渲染数量与公式出现次数一致，运行时页面未提前生成 .katex。"
+    },
+    {
+      "name": "html.structure",
+      "ok": true,
+      "detail": "跳转正文、单 h1、必要 UI 控件、答案展开按钮条件和无脚本提示均通过。"
+    }
+  ],
+  "limitations": [
+    "构建报告只记录静态构建检查。它不包含浏览器交互、字号持久化、抽屉、视口溢出、触控目标或 no-JS 行为的实测结果；这些必须用 verify_html.py 验证。",
+    "原书/编者来源、答案、页码映射、角色标签与图形几何由输入 JSON 编写，构建器不判断其是否真实、正确、完整或已获授权。",
+    "构建器不读取源 PDF；inspect_pdf.py / extract_pdf.py 的扫描与 OCR 结果需要单独核对。",
+    "构建器已把本地图片内嵌为 data URL，但不对 SVG/PNG 的数学含义或印刷质量负责。"
+  ],
+  "manual_review": [
+    "核对原书摘录、题目、图片的使用许可，以及 usage_note、source_note 对来源的说明是否如实。",
+    "逐题核对答案、解析和答案来源；尤其检查自动标签与自编例题/解答的归属。",
+    "核对 printed_pages / pdf_pages 与真实书页、PDF 物理页的对应关系，以及 section 覆盖范围。",
+    "核对图形、矢量示意图和矩阵算例的几何与数学正确性。",
+    "在目标浏览器中运行 verify_html.py，验收所有视口、交互、no-JS 与离线单页复制。"
+  ]
+}

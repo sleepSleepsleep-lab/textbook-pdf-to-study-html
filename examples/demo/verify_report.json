@@ -1,0 +1,1278 @@
+{
+  "schema": 1,
+  "tool": "textbook-pdf-to-study-html",
+  "version": "0.1.0",
+  "verified_at_utc": "2026-12-21T20:22:07Z",
+  "manifest": "manifest.json",
+  "build_report": "build_report.json",
+  "output_dir": "site",
+  "mode": "browser",
+  "math_mode": "prerender",
+  "static_only": false,
+  "skip_screenshots": false,
+  "screenshots_requested": true,
+  "browser_verified": true,
+  "static_ok": true,
+  "browser_ok": true,
+  "browser": {
+    "ran": true,
+    "engine": "chromium",
+    "channel": "bundled",
+    "version": "127.0.6533.17",
+    "headless": true
+  },
+  "viewports": [
+    "1440x900",
+    "1024x768",
+    "768x1024",
+    "390x844",
+    "360x720"
+  ],
+  "screenshots": [
+    {
+      "page": "index.html",
+      "viewport": "1440x900",
+      "path": "verify_evidence/screenshots/01-index--1440x900.png"
+    },
+    {
+      "page": "u1-1-vectors.html",
+      "viewport": "1440x900",
+      "path": "verify_evidence/screenshots/02-u1-1-vectors--1440x900.png"
+    },
+    {
+      "page": "u1-2a-matrix.html",
+      "viewport": "1440x900",
+      "path": "verify_evidence/screenshots/03-u1-2a-matrix--1440x900.png"
+    },
+    {
+      "page": "u1-2b-inverse.html",
+      "viewport": "1440x900",
+      "path": "verify_evidence/screenshots/04-u1-2b-inverse--1440x900.png"
+    },
+    {
+      "page": "u1-review.html",
+      "viewport": "1440x900",
+      "path": "verify_evidence/screenshots/05-u1-review--1440x900.png"
+    },
+    {
+      "page": "u2-1-eigen.html",
+      "viewport": "1440x900",
+      "path": "verify_evidence/screenshots/06-u2-1-eigen--1440x900.png"
+    },
+    {
+      "page": "u-app-least-squares.html",
+      "viewport": "1440x900",
+      "path": "verify_evidence/screenshots/07-u-app-least-squares--1440x900.png"
+    },
+    {
+      "page": "index.html",
+      "viewport": "390x844",
+      "path": "verify_evidence/screenshots/01-index--390x844.png"
+    },
+    {
+      "page": "u1-1-vectors.html",
+      "viewport": "390x844",
+      "path": "verify_evidence/screenshots/02-u1-1-vectors--390x844.png"
+    },
+    {
+      "page": "u1-2a-matrix.html",
+      "viewport": "390x844",
+      "path": "verify_evidence/screenshots/03-u1-2a-matrix--390x844.png"
+    },
+    {
+      "page": "u1-2b-inverse.html",
+      "viewport": "390x844",
+      "path": "verify_evidence/screenshots/04-u1-2b-inverse--390x844.png"
+    },
+    {
+      "page": "u1-review.html",
+      "viewport": "390x844",
+      "path": "verify_evidence/screenshots/05-u1-review--390x844.png"
+    },
+    {
+      "page": "u2-1-eigen.html",
+      "viewport": "390x844",
+      "path": "verify_evidence/screenshots/06-u2-1-eigen--390x844.png"
+    },
+    {
+      "page": "u-app-least-squares.html",
+      "viewport": "390x844",
+      "path": "verify_evidence/screenshots/07-u-app-least-squares--390x844.png"
+    }
+  ],
+  "static_pages": [
+    {
+      "file": "index.html",
+      "is_index": true,
+      "has_math": true,
+      "occurrences": 3,
+      "bytes": 279223,
+      "styles": 3,
+      "scripts": 1,
+      "katex": 3,
+      "expected_katex": 3,
+      "images": 1,
+      "ids": 15,
+      "anchors": 9,
+      "external_links": 0,
+      "details": {
+        "total": 1,
+        "sol": 0,
+        "ext": 0
+      },
+      "error_count": 0,
+      "errors": []
+    },
+    {
+      "file": "u1-1-vectors.html",
+      "is_index": false,
+      "has_math": true,
+      "occurrences": 105,
+      "bytes": 452552,
+      "styles": 3,
+      "scripts": 1,
+      "katex": 105,
+      "expected_katex": 105,
+      "images": 2,
+      "ids": 39,
+      "anchors": 13,
+      "external_links": 0,
+      "details": {
+        "total": 8,
+        "sol": 6,
+        "ext": 1
+      },
+      "error_count": 0,
+      "errors": []
+    },
+    {
+      "file": "u1-2a-matrix.html",
+      "is_index": false,
+      "has_math": true,
+      "occurrences": 46,
+      "bytes": 348124,
+      "styles": 3,
+      "scripts": 1,
+      "katex": 46,
+      "expected_katex": 46,
+      "images": 0,
+      "ids": 25,
+      "anchors": 11,
+      "external_links": 0,
+      "details": {
+        "total": 4,
+        "sol": 2,
+        "ext": 0
+      },
+      "error_count": 0,
+      "errors": []
+    },
+    {
+      "file": "u1-2b-inverse.html",
+      "is_index": false,
+      "has_math": true,
+      "occurrences": 57,
+      "bytes": 358677,
+      "styles": 3,
+      "scripts": 1,
+      "katex": 57,
+      "expected_katex": 57,
+      "images": 0,
+      "ids": 37,
+      "anchors": 13,
+      "external_links": 0,
+      "details": {
+        "total": 8,
+        "sol": 6,
+        "ext": 0
+      },
+      "error_count": 0,
+      "errors": []
+    },
+    {
+      "file": "u1-review.html",
+      "is_index": false,
+      "has_math": true,
+      "occurrences": 41,
+      "bytes": 308957,
+      "styles": 3,
+      "scripts": 1,
+      "katex": 41,
+      "expected_katex": 41,
+      "images": 0,
+      "ids": 25,
+      "anchors": 11,
+      "external_links": 0,
+      "details": {
+        "total": 3,
+        "sol": 2,
+        "ext": 0
+      },
+      "error_count": 0,
+      "errors": []
+    },
+    {
+      "file": "u2-1-eigen.html",
+      "is_index": false,
+      "has_math": true,
+      "occurrences": 141,
+      "bytes": 427338,
+      "styles": 3,
+      "scripts": 1,
+      "katex": 141,
+      "expected_katex": 141,
+      "images": 0,
+      "ids": 59,
+      "anchors": 20,
+      "external_links": 0,
+      "details": {
+        "total": 12,
+        "sol": 10,
+        "ext": 1
+      },
+      "error_count": 0,
+      "errors": []
+    },
+    {
+      "file": "u-app-least-squares.html",
+      "is_index": false,
+      "has_math": true,
+      "occurrences": 76,
+      "bytes": 376947,
+      "styles": 3,
+      "scripts": 1,
+      "katex": 76,
+      "expected_katex": 76,
+      "images": 0,
+      "ids": 43,
+      "anchors": 13,
+      "external_links": 0,
+      "details": {
+        "total": 8,
+        "sol": 6,
+        "ext": 1
+      },
+      "error_count": 0,
+      "errors": []
+    }
+  ],
+  "checks": [
+    {
+      "stage": "static",
+      "check": "构建报告与验证清单",
+      "page": "",
+      "viewport": "",
+      "ok": true,
+      "detail": "构建报告列出 7 个生成页面（索引 1、单元 6）。"
+    },
+    {
+      "stage": "static",
+      "check": "HTML 静态审计",
+      "page": "index.html",
+      "viewport": "",
+      "ok": true,
+      "detail": "样式 3、脚本 1、初始 .katex 3/3、图片 1 张、ID 15 个、链接 9 个（外链 0 个）、details.sol 0 个。"
+    },
+    {
+      "stage": "static",
+      "check": "HTML 静态审计",
+      "page": "u1-1-vectors.html",
+      "viewport": "",
+      "ok": true,
+      "detail": "样式 3、脚本 1、初始 .katex 105/105、图片 2 张、ID 39 个、链接 13 个（外链 0 个）、details.sol 6 个。"
+    },
+    {
+      "stage": "static",
+      "check": "HTML 静态审计",
+      "page": "u1-2a-matrix.html",
+      "viewport": "",
+      "ok": true,
+      "detail": "样式 3、脚本 1、初始 .katex 46/46、图片 0 张、ID 25 个、链接 11 个（外链 0 个）、details.sol 2 个。"
+    },
+    {
+      "stage": "static",
+      "check": "HTML 静态审计",
+      "page": "u1-2b-inverse.html",
+      "viewport": "",
+      "ok": true,
+      "detail": "样式 3、脚本 1、初始 .katex 57/57、图片 0 张、ID 37 个、链接 13 个（外链 0 个）、details.sol 6 个。"
+    },
+    {
+      "stage": "static",
+      "check": "HTML 静态审计",
+      "page": "u1-review.html",
+      "viewport": "",
+      "ok": true,
+      "detail": "样式 3、脚本 1、初始 .katex 41/41、图片 0 张、ID 25 个、链接 11 个（外链 0 个）、details.sol 2 个。"
+    },
+    {
+      "stage": "static",
+      "check": "HTML 静态审计",
+      "page": "u2-1-eigen.html",
+      "viewport": "",
+      "ok": true,
+      "detail": "样式 3、脚本 1、初始 .katex 141/141、图片 0 张、ID 59 个、链接 20 个（外链 0 个）、details.sol 10 个。"
+    },
+    {
+      "stage": "static",
+      "check": "HTML 静态审计",
+      "page": "u-app-least-squares.html",
+      "viewport": "",
+      "ok": true,
+      "detail": "样式 3、脚本 1、初始 .katex 76/76、图片 0 张、ID 43 个、链接 13 个（外链 0 个）、details.sol 6 个。"
+    },
+    {
+      "stage": "browser",
+      "check": "加载与响应式布局",
+      "page": "index.html",
+      "viewport": "1440x900",
+      "ok": true,
+      "detail": "无横向溢出；.katex 3/3；图片 1 张完好；无 console 错误、外部或额外资源请求。"
+    },
+    {
+      "stage": "browser",
+      "check": "加载与响应式布局",
+      "page": "u1-1-vectors.html",
+      "viewport": "1440x900",
+      "ok": true,
+      "detail": "无横向溢出；.katex 105/105；图片 2 张完好；无 console 错误、外部或额外资源请求。"
+    },
+    {
+      "stage": "browser",
+      "check": "加载与响应式布局",
+      "page": "u1-2a-matrix.html",
+      "viewport": "1440x900",
+      "ok": true,
+      "detail": "无横向溢出；.katex 46/46；图片 0 张完好；无 console 错误、外部或额外资源请求。"
+    },
+    {
+      "stage": "browser",
+      "check": "加载与响应式布局",
+      "page": "u1-2b-inverse.html",
+      "viewport": "1440x900",
+      "ok": true,
+      "detail": "无横向溢出；.katex 57/57；图片 0 张完好；无 console 错误、外部或额外资源请求。"
+    },
+    {
+      "stage": "browser",
+      "check": "加载与响应式布局",
+      "page": "u1-review.html",
+      "viewport": "1440x900",
+      "ok": true,
+      "detail": "无横向溢出；.katex 41/41；图片 0 张完好；无 console 错误、外部或额外资源请求。"
+    },
+    {
+      "stage": "browser",
+      "check": "加载与响应式布局",
+      "page": "u2-1-eigen.html",
+      "viewport": "1440x900",
+      "ok": true,
+      "detail": "无横向溢出；.katex 141/141；图片 0 张完好；无 console 错误、外部或额外资源请求。"
+    },
+    {
+      "stage": "browser",
+      "check": "加载与响应式布局",
+      "page": "u-app-least-squares.html",
+      "viewport": "1440x900",
+      "ok": true,
+      "detail": "无横向溢出；.katex 76/76；图片 0 张完好；无 console 错误、外部或额外资源请求。"
+    },
+    {
+      "stage": "browser",
+      "check": "字号控制与持久化",
+      "page": "index.html",
+      "viewport": "1440x900",
+      "ok": true,
+      "detail": "字号 14–40、按钮/快捷键/重置、上下限提示与 disabled 状态、localStorage 持久化及越界钳制均通过。"
+    },
+    {
+      "stage": "browser",
+      "check": "答案展开与收起",
+      "page": "u1-1-vectors.html",
+      "viewport": "1440x900",
+      "ok": true,
+      "detail": "details.sol 6 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。"
+    },
+    {
+      "stage": "browser",
+      "check": "答案展开与收起",
+      "page": "u1-2a-matrix.html",
+      "viewport": "1440x900",
+      "ok": true,
+      "detail": "details.sol 2 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。"
+    },
+    {
+      "stage": "browser",
+      "check": "答案展开与收起",
+      "page": "u1-2b-inverse.html",
+      "viewport": "1440x900",
+      "ok": true,
+      "detail": "details.sol 6 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。"
+    },
+    {
+      "stage": "browser",
+      "check": "答案展开与收起",
+      "page": "u1-review.html",
+      "viewport": "1440x900",
+      "ok": true,
+      "detail": "details.sol 2 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。"
+    },
+    {
+      "stage": "browser",
+      "check": "答案展开与收起",
+      "page": "u2-1-eigen.html",
+      "viewport": "1440x900",
+      "ok": true,
+      "detail": "details.sol 10 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。"
+    },
+    {
+      "stage": "browser",
+      "check": "答案展开与收起",
+      "page": "u-app-least-squares.html",
+      "viewport": "1440x900",
+      "ok": true,
+      "detail": "details.sol 6 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。"
+    },
+    {
+      "stage": "browser",
+      "check": "加载与响应式布局",
+      "page": "index.html",
+      "viewport": "1024x768",
+      "ok": true,
+      "detail": "无横向溢出；.katex 3/3；图片 1 张完好；无 console 错误、外部或额外资源请求。"
+    },
+    {
+      "stage": "browser",
+      "check": "加载与响应式布局",
+      "page": "u1-1-vectors.html",
+      "viewport": "1024x768",
+      "ok": true,
+      "detail": "无横向溢出；.katex 105/105；图片 2 张完好；无 console 错误、外部或额外资源请求。"
+    },
+    {
+      "stage": "browser",
+      "check": "加载与响应式布局",
+      "page": "u1-2a-matrix.html",
+      "viewport": "1024x768",
+      "ok": true,
+      "detail": "无横向溢出；.katex 46/46；图片 0 张完好；无 console 错误、外部或额外资源请求。"
+    },
+    {
+      "stage": "browser",
+      "check": "加载与响应式布局",
+      "page": "u1-2b-inverse.html",
+      "viewport": "1024x768",
+      "ok": true,
+      "detail": "无横向溢出；.katex 57/57；图片 0 张完好；无 console 错误、外部或额外资源请求。"
+    },
+    {
+      "stage": "browser",
+      "check": "加载与响应式布局",
+      "page": "u1-review.html",
+      "viewport": "1024x768",
+      "ok": true,
+      "detail": "无横向溢出；.katex 41/41；图片 0 张完好；无 console 错误、外部或额外资源请求。"
+    },
+    {
+      "stage": "browser",
+      "check": "加载与响应式布局",
+      "page": "u2-1-eigen.html",
+      "viewport": "1024x768",
+      "ok": true,
+      "detail": "无横向溢出；.katex 141/141；图片 0 张完好；无 console 错误、外部或额外资源请求。"
+    },
+    {
+      "stage": "browser",
+      "check": "加载与响应式布局",
+      "page": "u-app-least-squares.html",
+      "viewport": "1024x768",
+      "ok": true,
+      "detail": "无横向溢出；.katex 76/76；图片 0 张完好；无 console 错误、外部或额外资源请求。"
+    },
+    {
+      "stage": "browser",
+      "check": "字号控制与持久化",
+      "page": "index.html",
+      "viewport": "1024x768",
+      "ok": true,
+      "detail": "字号 14–40、按钮/快捷键/重置、上下限提示与 disabled 状态、localStorage 持久化及越界钳制均通过。"
+    },
+    {
+      "stage": "browser",
+      "check": "答案展开与收起",
+      "page": "u1-1-vectors.html",
+      "viewport": "1024x768",
+      "ok": true,
+      "detail": "details.sol 6 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。"
+    },
+    {
+      "stage": "browser",
+      "check": "侧栏抽屉",
+      "page": "u1-1-vectors.html",
+      "viewport": "1024x768",
+      "ok": true,
+      "detail": "打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。"
+    },
+    {
+      "stage": "browser",
+      "check": "答案展开与收起",
+      "page": "u1-2a-matrix.html",
+      "viewport": "1024x768",
+      "ok": true,
+      "detail": "details.sol 2 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。"
+    },
+    {
+      "stage": "browser",
+      "check": "侧栏抽屉",
+      "page": "u1-2a-matrix.html",
+      "viewport": "1024x768",
+      "ok": true,
+      "detail": "打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。"
+    },
+    {
+      "stage": "browser",
+      "check": "答案展开与收起",
+      "page": "u1-2b-inverse.html",
+      "viewport": "1024x768",
+      "ok": true,
+      "detail": "details.sol 6 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。"
+    },
+    {
+      "stage": "browser",
+      "check": "侧栏抽屉",
+      "page": "u1-2b-inverse.html",
+      "viewport": "1024x768",
+      "ok": true,
+      "detail": "打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。"
+    },
+    {
+      "stage": "browser",
+      "check": "答案展开与收起",
+      "page": "u1-review.html",
+      "viewport": "1024x768",
+      "ok": true,
+      "detail": "details.sol 2 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。"
+    },
+    {
+      "stage": "browser",
+      "check": "侧栏抽屉",
+      "page": "u1-review.html",
+      "viewport": "1024x768",
+      "ok": true,
+      "detail": "打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。"
+    },
+    {
+      "stage": "browser",
+      "check": "答案展开与收起",
+      "page": "u2-1-eigen.html",
+      "viewport": "1024x768",
+      "ok": true,
+      "detail": "details.sol 10 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。"
+    },
+    {
+      "stage": "browser",
+      "check": "侧栏抽屉",
+      "page": "u2-1-eigen.html",
+      "viewport": "1024x768",
+      "ok": true,
+      "detail": "打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。"
+    },
+    {
+      "stage": "browser",
+      "check": "答案展开与收起",
+      "page": "u-app-least-squares.html",
+      "viewport": "1024x768",
+      "ok": true,
+      "detail": "details.sol 6 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。"
+    },
+    {
+      "stage": "browser",
+      "check": "侧栏抽屉",
+      "page": "u-app-least-squares.html",
+      "viewport": "1024x768",
+      "ok": true,
+      "detail": "打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。"
+    },
+    {
+      "stage": "browser",
+      "check": "加载与响应式布局",
+      "page": "index.html",
+      "viewport": "768x1024",
+      "ok": true,
+      "detail": "无横向溢出；.katex 3/3；图片 1 张完好；无 console 错误、外部或额外资源请求。"
+    },
+    {
+      "stage": "browser",
+      "check": "加载与响应式布局",
+      "page": "u1-1-vectors.html",
+      "viewport": "768x1024",
+      "ok": true,
+      "detail": "无横向溢出；.katex 105/105；图片 2 张完好；无 console 错误、外部或额外资源请求。"
+    },
+    {
+      "stage": "browser",
+      "check": "加载与响应式布局",
+      "page": "u1-2a-matrix.html",
+      "viewport": "768x1024",
+      "ok": true,
+      "detail": "无横向溢出；.katex 46/46；图片 0 张完好；无 console 错误、外部或额外资源请求。"
+    },
+    {
+      "stage": "browser",
+      "check": "加载与响应式布局",
+      "page": "u1-2b-inverse.html",
+      "viewport": "768x1024",
+      "ok": true,
+      "detail": "无横向溢出；.katex 57/57；图片 0 张完好；无 console 错误、外部或额外资源请求。"
+    },
+    {
+      "stage": "browser",
+      "check": "加载与响应式布局",
+      "page": "u1-review.html",
+      "viewport": "768x1024",
+      "ok": true,
+      "detail": "无横向溢出；.katex 41/41；图片 0 张完好；无 console 错误、外部或额外资源请求。"
+    },
+    {
+      "stage": "browser",
+      "check": "加载与响应式布局",
+      "page": "u2-1-eigen.html",
+      "viewport": "768x1024",
+      "ok": true,
+      "detail": "无横向溢出；.katex 141/141；图片 0 张完好；无 console 错误、外部或额外资源请求。"
+    },
+    {
+      "stage": "browser",
+      "check": "加载与响应式布局",
+      "page": "u-app-least-squares.html",
+      "viewport": "768x1024",
+      "ok": true,
+      "detail": "无横向溢出；.katex 76/76；图片 0 张完好；无 console 错误、外部或额外资源请求。"
+    },
+    {
+      "stage": "browser",
+      "check": "字号控制与持久化",
+      "page": "index.html",
+      "viewport": "768x1024",
+      "ok": true,
+      "detail": "字号 14–40、按钮/快捷键/重置、上下限提示与 disabled 状态、localStorage 持久化及越界钳制均通过。"
+    },
+    {
+      "stage": "browser",
+      "check": "答案展开与收起",
+      "page": "u1-1-vectors.html",
+      "viewport": "768x1024",
+      "ok": true,
+      "detail": "details.sol 6 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。"
+    },
+    {
+      "stage": "browser",
+      "check": "侧栏抽屉",
+      "page": "u1-1-vectors.html",
+      "viewport": "768x1024",
+      "ok": true,
+      "detail": "打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。"
+    },
+    {
+      "stage": "browser",
+      "check": "答案展开与收起",
+      "page": "u1-2a-matrix.html",
+      "viewport": "768x1024",
+      "ok": true,
+      "detail": "details.sol 2 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。"
+    },
+    {
+      "stage": "browser",
+      "check": "侧栏抽屉",
+      "page": "u1-2a-matrix.html",
+      "viewport": "768x1024",
+      "ok": true,
+      "detail": "打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。"
+    },
+    {
+      "stage": "browser",
+      "check": "答案展开与收起",
+      "page": "u1-2b-inverse.html",
+      "viewport": "768x1024",
+      "ok": true,
+      "detail": "details.sol 6 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。"
+    },
+    {
+      "stage": "browser",
+      "check": "侧栏抽屉",
+      "page": "u1-2b-inverse.html",
+      "viewport": "768x1024",
+      "ok": true,
+      "detail": "打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。"
+    },
+    {
+      "stage": "browser",
+      "check": "答案展开与收起",
+      "page": "u1-review.html",
+      "viewport": "768x1024",
+      "ok": true,
+      "detail": "details.sol 2 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。"
+    },
+    {
+      "stage": "browser",
+      "check": "侧栏抽屉",
+      "page": "u1-review.html",
+      "viewport": "768x1024",
+      "ok": true,
+      "detail": "打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。"
+    },
+    {
+      "stage": "browser",
+      "check": "答案展开与收起",
+      "page": "u2-1-eigen.html",
+      "viewport": "768x1024",
+      "ok": true,
+      "detail": "details.sol 10 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。"
+    },
+    {
+      "stage": "browser",
+      "check": "侧栏抽屉",
+      "page": "u2-1-eigen.html",
+      "viewport": "768x1024",
+      "ok": true,
+      "detail": "打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。"
+    },
+    {
+      "stage": "browser",
+      "check": "答案展开与收起",
+      "page": "u-app-least-squares.html",
+      "viewport": "768x1024",
+      "ok": true,
+      "detail": "details.sol 6 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。"
+    },
+    {
+      "stage": "browser",
+      "check": "侧栏抽屉",
+      "page": "u-app-least-squares.html",
+      "viewport": "768x1024",
+      "ok": true,
+      "detail": "打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。"
+    },
+    {
+      "stage": "browser",
+      "check": "加载与响应式布局",
+      "page": "index.html",
+      "viewport": "390x844",
+      "ok": true,
+      "detail": "无横向溢出；.katex 3/3；图片 1 张完好；无 console 错误、外部或额外资源请求。 移动端触控目标 11 个均不小于 44×44。"
+    },
+    {
+      "stage": "browser",
+      "check": "加载与响应式布局",
+      "page": "u1-1-vectors.html",
+      "viewport": "390x844",
+      "ok": true,
+      "detail": "无横向溢出；.katex 105/105；图片 2 张完好；无 console 错误、外部或额外资源请求。 移动端触控目标 16 个均不小于 44×44。"
+    },
+    {
+      "stage": "browser",
+      "check": "加载与响应式布局",
+      "page": "u1-2a-matrix.html",
+      "viewport": "390x844",
+      "ok": true,
+      "detail": "无横向溢出；.katex 46/46；图片 0 张完好；无 console 错误、外部或额外资源请求。 移动端触控目标 13 个均不小于 44×44。"
+    },
+    {
+      "stage": "browser",
+      "check": "加载与响应式布局",
+      "page": "u1-2b-inverse.html",
+      "viewport": "390x844",
+      "ok": true,
+      "detail": "无横向溢出；.katex 57/57；图片 0 张完好；无 console 错误、外部或额外资源请求。 移动端触控目标 17 个均不小于 44×44。"
+    },
+    {
+      "stage": "browser",
+      "check": "加载与响应式布局",
+      "page": "u1-review.html",
+      "viewport": "390x844",
+      "ok": true,
+      "detail": "无横向溢出；.katex 41/41；图片 0 张完好；无 console 错误、外部或额外资源请求。 移动端触控目标 12 个均不小于 44×44。"
+    },
+    {
+      "stage": "browser",
+      "check": "加载与响应式布局",
+      "page": "u2-1-eigen.html",
+      "viewport": "390x844",
+      "ok": true,
+      "detail": "无横向溢出；.katex 141/141；图片 0 张完好；无 console 错误、外部或额外资源请求。 移动端触控目标 21 个均不小于 44×44。"
+    },
+    {
+      "stage": "browser",
+      "check": "加载与响应式布局",
+      "page": "u-app-least-squares.html",
+      "viewport": "390x844",
+      "ok": true,
+      "detail": "无横向溢出；.katex 76/76；图片 0 张完好；无 console 错误、外部或额外资源请求。 移动端触控目标 16 个均不小于 44×44。"
+    },
+    {
+      "stage": "browser",
+      "check": "字号控制与持久化",
+      "page": "index.html",
+      "viewport": "390x844",
+      "ok": true,
+      "detail": "字号 14–40、按钮/快捷键/重置、上下限提示与 disabled 状态、localStorage 持久化及越界钳制均通过。"
+    },
+    {
+      "stage": "browser",
+      "check": "答案展开与收起",
+      "page": "u1-1-vectors.html",
+      "viewport": "390x844",
+      "ok": true,
+      "detail": "details.sol 6 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。"
+    },
+    {
+      "stage": "browser",
+      "check": "侧栏抽屉",
+      "page": "u1-1-vectors.html",
+      "viewport": "390x844",
+      "ok": true,
+      "detail": "打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。 抽屉内触控目标均不小于 44×44。"
+    },
+    {
+      "stage": "browser",
+      "check": "抽屉遮罩与焦点围栏",
+      "page": "u1-1-vectors.html",
+      "viewport": "390x844",
+      "ok": true,
+      "detail": "点击遮罩关闭并恢复焦点；Shift+Tab/Tab 焦点保持在侧栏内并循环；点击 #nav-close 关闭并恢复焦点。"
+    },
+    {
+      "stage": "browser",
+      "check": "答案展开与收起",
+      "page": "u1-2a-matrix.html",
+      "viewport": "390x844",
+      "ok": true,
+      "detail": "details.sol 2 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。"
+    },
+    {
+      "stage": "browser",
+      "check": "侧栏抽屉",
+      "page": "u1-2a-matrix.html",
+      "viewport": "390x844",
+      "ok": true,
+      "detail": "打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。 抽屉内触控目标均不小于 44×44。"
+    },
+    {
+      "stage": "browser",
+      "check": "抽屉遮罩与焦点围栏",
+      "page": "u1-2a-matrix.html",
+      "viewport": "390x844",
+      "ok": true,
+      "detail": "点击遮罩关闭并恢复焦点；Shift+Tab/Tab 焦点保持在侧栏内并循环；点击 #nav-close 关闭并恢复焦点。"
+    },
+    {
+      "stage": "browser",
+      "check": "答案展开与收起",
+      "page": "u1-2b-inverse.html",
+      "viewport": "390x844",
+      "ok": true,
+      "detail": "details.sol 6 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。"
+    },
+    {
+      "stage": "browser",
+      "check": "侧栏抽屉",
+      "page": "u1-2b-inverse.html",
+      "viewport": "390x844",
+      "ok": true,
+      "detail": "打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。 抽屉内触控目标均不小于 44×44。"
+    },
+    {
+      "stage": "browser",
+      "check": "抽屉遮罩与焦点围栏",
+      "page": "u1-2b-inverse.html",
+      "viewport": "390x844",
+      "ok": true,
+      "detail": "点击遮罩关闭并恢复焦点；Shift+Tab/Tab 焦点保持在侧栏内并循环；点击 #nav-close 关闭并恢复焦点。"
+    },
+    {
+      "stage": "browser",
+      "check": "答案展开与收起",
+      "page": "u1-review.html",
+      "viewport": "390x844",
+      "ok": true,
+      "detail": "details.sol 2 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。"
+    },
+    {
+      "stage": "browser",
+      "check": "侧栏抽屉",
+      "page": "u1-review.html",
+      "viewport": "390x844",
+      "ok": true,
+      "detail": "打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。 抽屉内触控目标均不小于 44×44。"
+    },
+    {
+      "stage": "browser",
+      "check": "抽屉遮罩与焦点围栏",
+      "page": "u1-review.html",
+      "viewport": "390x844",
+      "ok": true,
+      "detail": "点击遮罩关闭并恢复焦点；Shift+Tab/Tab 焦点保持在侧栏内并循环；点击 #nav-close 关闭并恢复焦点。"
+    },
+    {
+      "stage": "browser",
+      "check": "答案展开与收起",
+      "page": "u2-1-eigen.html",
+      "viewport": "390x844",
+      "ok": true,
+      "detail": "details.sol 10 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。"
+    },
+    {
+      "stage": "browser",
+      "check": "侧栏抽屉",
+      "page": "u2-1-eigen.html",
+      "viewport": "390x844",
+      "ok": true,
+      "detail": "打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。 抽屉内触控目标均不小于 44×44。"
+    },
+    {
+      "stage": "browser",
+      "check": "抽屉遮罩与焦点围栏",
+      "page": "u2-1-eigen.html",
+      "viewport": "390x844",
+      "ok": true,
+      "detail": "点击遮罩关闭并恢复焦点；Shift+Tab/Tab 焦点保持在侧栏内并循环；点击 #nav-close 关闭并恢复焦点。"
+    },
+    {
+      "stage": "browser",
+      "check": "答案展开与收起",
+      "page": "u-app-least-squares.html",
+      "viewport": "390x844",
+      "ok": true,
+      "detail": "details.sol 6 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。"
+    },
+    {
+      "stage": "browser",
+      "check": "侧栏抽屉",
+      "page": "u-app-least-squares.html",
+      "viewport": "390x844",
+      "ok": true,
+      "detail": "打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。 抽屉内触控目标均不小于 44×44。"
+    },
+    {
+      "stage": "browser",
+      "check": "抽屉遮罩与焦点围栏",
+      "page": "u-app-least-squares.html",
+      "viewport": "390x844",
+      "ok": true,
+      "detail": "点击遮罩关闭并恢复焦点；Shift+Tab/Tab 焦点保持在侧栏内并循环；点击 #nav-close 关闭并恢复焦点。"
+    },
+    {
+      "stage": "browser",
+      "check": "加载与响应式布局",
+      "page": "index.html",
+      "viewport": "360x720",
+      "ok": true,
+      "detail": "无横向溢出；.katex 3/3；图片 1 张完好；无 console 错误、外部或额外资源请求。 移动端触控目标 11 个均不小于 44×44。"
+    },
+    {
+      "stage": "browser",
+      "check": "加载与响应式布局",
+      "page": "u1-1-vectors.html",
+      "viewport": "360x720",
+      "ok": true,
+      "detail": "无横向溢出；.katex 105/105；图片 2 张完好；无 console 错误、外部或额外资源请求。 移动端触控目标 16 个均不小于 44×44。"
+    },
+    {
+      "stage": "browser",
+      "check": "加载与响应式布局",
+      "page": "u1-2a-matrix.html",
+      "viewport": "360x720",
+      "ok": true,
+      "detail": "无横向溢出；.katex 46/46；图片 0 张完好；无 console 错误、外部或额外资源请求。 移动端触控目标 13 个均不小于 44×44。"
+    },
+    {
+      "stage": "browser",
+      "check": "加载与响应式布局",
+      "page": "u1-2b-inverse.html",
+      "viewport": "360x720",
+      "ok": true,
+      "detail": "无横向溢出；.katex 57/57；图片 0 张完好；无 console 错误、外部或额外资源请求。 移动端触控目标 17 个均不小于 44×44。"
+    },
+    {
+      "stage": "browser",
+      "check": "加载与响应式布局",
+      "page": "u1-review.html",
+      "viewport": "360x720",
+      "ok": true,
+      "detail": "无横向溢出；.katex 41/41；图片 0 张完好；无 console 错误、外部或额外资源请求。 移动端触控目标 12 个均不小于 44×44。"
+    },
+    {
+      "stage": "browser",
+      "check": "加载与响应式布局",
+      "page": "u2-1-eigen.html",
+      "viewport": "360x720",
+      "ok": true,
+      "detail": "无横向溢出；.katex 141/141；图片 0 张完好；无 console 错误、外部或额外资源请求。 移动端触控目标 21 个均不小于 44×44。"
+    },
+    {
+      "stage": "browser",
+      "check": "加载与响应式布局",
+      "page": "u-app-least-squares.html",
+      "viewport": "360x720",
+      "ok": true,
+      "detail": "无横向溢出；.katex 76/76；图片 0 张完好；无 console 错误、外部或额外资源请求。 移动端触控目标 16 个均不小于 44×44。"
+    },
+    {
+      "stage": "browser",
+      "check": "字号控制与持久化",
+      "page": "index.html",
+      "viewport": "360x720",
+      "ok": true,
+      "detail": "字号 14–40、按钮/快捷键/重置、上下限提示与 disabled 状态、localStorage 持久化及越界钳制均通过。"
+    },
+    {
+      "stage": "browser",
+      "check": "答案展开与收起",
+      "page": "u1-1-vectors.html",
+      "viewport": "360x720",
+      "ok": true,
+      "detail": "details.sol 6 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。"
+    },
+    {
+      "stage": "browser",
+      "check": "侧栏抽屉",
+      "page": "u1-1-vectors.html",
+      "viewport": "360x720",
+      "ok": true,
+      "detail": "打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。 抽屉内触控目标均不小于 44×44。"
+    },
+    {
+      "stage": "browser",
+      "check": "答案展开与收起",
+      "page": "u1-2a-matrix.html",
+      "viewport": "360x720",
+      "ok": true,
+      "detail": "details.sol 2 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。"
+    },
+    {
+      "stage": "browser",
+      "check": "侧栏抽屉",
+      "page": "u1-2a-matrix.html",
+      "viewport": "360x720",
+      "ok": true,
+      "detail": "打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。 抽屉内触控目标均不小于 44×44。"
+    },
+    {
+      "stage": "browser",
+      "check": "答案展开与收起",
+      "page": "u1-2b-inverse.html",
+      "viewport": "360x720",
+      "ok": true,
+      "detail": "details.sol 6 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。"
+    },
+    {
+      "stage": "browser",
+      "check": "侧栏抽屉",
+      "page": "u1-2b-inverse.html",
+      "viewport": "360x720",
+      "ok": true,
+      "detail": "打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。 抽屉内触控目标均不小于 44×44。"
+    },
+    {
+      "stage": "browser",
+      "check": "答案展开与收起",
+      "page": "u1-review.html",
+      "viewport": "360x720",
+      "ok": true,
+      "detail": "details.sol 2 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。"
+    },
+    {
+      "stage": "browser",
+      "check": "侧栏抽屉",
+      "page": "u1-review.html",
+      "viewport": "360x720",
+      "ok": true,
+      "detail": "打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。 抽屉内触控目标均不小于 44×44。"
+    },
+    {
+      "stage": "browser",
+      "check": "答案展开与收起",
+      "page": "u2-1-eigen.html",
+      "viewport": "360x720",
+      "ok": true,
+      "detail": "details.sol 10 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。"
+    },
+    {
+      "stage": "browser",
+      "check": "侧栏抽屉",
+      "page": "u2-1-eigen.html",
+      "viewport": "360x720",
+      "ok": true,
+      "detail": "打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。 抽屉内触控目标均不小于 44×44。"
+    },
+    {
+      "stage": "browser",
+      "check": "答案展开与收起",
+      "page": "u-app-least-squares.html",
+      "viewport": "360x720",
+      "ok": true,
+      "detail": "details.sol 6 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。"
+    },
+    {
+      "stage": "browser",
+      "check": "侧栏抽屉",
+      "page": "u-app-least-squares.html",
+      "viewport": "360x720",
+      "ok": true,
+      "detail": "打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。 抽屉内触控目标均不小于 44×44。"
+    },
+    {
+      "stage": "browser",
+      "check": "无 JavaScript 降级",
+      "page": "index.html",
+      "viewport": "1440x900",
+      "ok": true,
+      "detail": "无 JS 时工具/进度/遮罩/关闭按钮隐藏，主内容与 noscript 提示可见，目录可用、布局无溢出、公式/图可供阅读（details.sol 0 个；details.ext 0 个）。"
+    },
+    {
+      "stage": "browser",
+      "check": "无 JavaScript 降级",
+      "page": "u1-1-vectors.html",
+      "viewport": "1440x900",
+      "ok": true,
+      "detail": "无 JS 时工具/进度/遮罩/关闭按钮隐藏，主内容与 noscript 提示可见，目录可用、布局无溢出、公式/图可供阅读（details.sol 6 个（首个已展开并收起）；details.ext 1 个（首个已展开并收起））。 侧栏静态显示，窄屏切换不依赖 JS。"
+    },
+    {
+      "stage": "browser",
+      "check": "无 JavaScript 降级",
+      "page": "u1-2a-matrix.html",
+      "viewport": "1440x900",
+      "ok": true,
+      "detail": "无 JS 时工具/进度/遮罩/关闭按钮隐藏，主内容与 noscript 提示可见，目录可用、布局无溢出、公式/图可供阅读（details.sol 2 个（首个已展开并收起）；details.ext 0 个）。 侧栏静态显示，窄屏切换不依赖 JS。"
+    },
+    {
+      "stage": "browser",
+      "check": "无 JavaScript 降级",
+      "page": "u1-2b-inverse.html",
+      "viewport": "1440x900",
+      "ok": true,
+      "detail": "无 JS 时工具/进度/遮罩/关闭按钮隐藏，主内容与 noscript 提示可见，目录可用、布局无溢出、公式/图可供阅读（details.sol 6 个（首个已展开并收起）；details.ext 0 个）。 侧栏静态显示，窄屏切换不依赖 JS。"
+    },
+    {
+      "stage": "browser",
+      "check": "无 JavaScript 降级",
+      "page": "u1-review.html",
+      "viewport": "1440x900",
+      "ok": true,
+      "detail": "无 JS 时工具/进度/遮罩/关闭按钮隐藏，主内容与 noscript 提示可见，目录可用、布局无溢出、公式/图可供阅读（details.sol 2 个（首个已展开并收起）；details.ext 0 个）。 侧栏静态显示，窄屏切换不依赖 JS。"
+    },
+    {
+      "stage": "browser",
+      "check": "无 JavaScript 降级",
+      "page": "u2-1-eigen.html",
+      "viewport": "1440x900",
+      "ok": true,
+      "detail": "无 JS 时工具/进度/遮罩/关闭按钮隐藏，主内容与 noscript 提示可见，目录可用、布局无溢出、公式/图可供阅读（details.sol 10 个（首个已展开并收起）；details.ext 1 个（首个已展开并收起））。 侧栏静态显示，窄屏切换不依赖 JS。"
+    },
+    {
+      "stage": "browser",
+      "check": "无 JavaScript 降级",
+      "page": "u-app-least-squares.html",
+      "viewport": "1440x900",
+      "ok": true,
+      "detail": "无 JS 时工具/进度/遮罩/关闭按钮隐藏，主内容与 noscript 提示可见，目录可用、布局无溢出、公式/图可供阅读（details.sol 6 个（首个已展开并收起）；details.ext 1 个（首个已展开并收起））。 侧栏静态显示，窄屏切换不依赖 JS。"
+    },
+    {
+      "stage": "browser",
+      "check": "无 JavaScript 降级",
+      "page": "index.html",
+      "viewport": "390x844",
+      "ok": true,
+      "detail": "无 JS 时工具/进度/遮罩/关闭按钮隐藏，主内容与 noscript 提示可见，目录可用、布局无溢出、公式/图可供阅读（details.sol 0 个；details.ext 0 个）。"
+    },
+    {
+      "stage": "browser",
+      "check": "无 JavaScript 降级",
+      "page": "u1-1-vectors.html",
+      "viewport": "390x844",
+      "ok": true,
+      "detail": "无 JS 时工具/进度/遮罩/关闭按钮隐藏，主内容与 noscript 提示可见，目录可用、布局无溢出、公式/图可供阅读（details.sol 6 个（首个已展开并收起）；details.ext 1 个（首个已展开并收起））。 侧栏静态显示，position:static。"
+    },
+    {
+      "stage": "browser",
+      "check": "无 JavaScript 降级",
+      "page": "u1-2a-matrix.html",
+      "viewport": "390x844",
+      "ok": true,
+      "detail": "无 JS 时工具/进度/遮罩/关闭按钮隐藏，主内容与 noscript 提示可见，目录可用、布局无溢出、公式/图可供阅读（details.sol 2 个（首个已展开并收起）；details.ext 0 个）。 侧栏静态显示，position:static。"
+    },
+    {
+      "stage": "browser",
+      "check": "无 JavaScript 降级",
+      "page": "u1-2b-inverse.html",
+      "viewport": "390x844",
+      "ok": true,
+      "detail": "无 JS 时工具/进度/遮罩/关闭按钮隐藏，主内容与 noscript 提示可见，目录可用、布局无溢出、公式/图可供阅读（details.sol 6 个（首个已展开并收起）；details.ext 0 个）。 侧栏静态显示，position:static。"
+    },
+    {
+      "stage": "browser",
+      "check": "无 JavaScript 降级",
+      "page": "u1-review.html",
+      "viewport": "390x844",
+      "ok": true,
+      "detail": "无 JS 时工具/进度/遮罩/关闭按钮隐藏，主内容与 noscript 提示可见，目录可用、布局无溢出、公式/图可供阅读（details.sol 2 个（首个已展开并收起）；details.ext 0 个）。 侧栏静态显示，position:static。"
+    },
+    {
+      "stage": "browser",
+      "check": "无 JavaScript 降级",
+      "page": "u2-1-eigen.html",
+      "viewport": "390x844",
+      "ok": true,
+      "detail": "无 JS 时工具/进度/遮罩/关闭按钮隐藏，主内容与 noscript 提示可见，目录可用、布局无溢出、公式/图可供阅读（details.sol 10 个（首个已展开并收起）；details.ext 1 个（首个已展开并收起））。 侧栏静态显示，position:static。"
+    },
+    {
+      "stage": "browser",
+      "check": "无 JavaScript 降级",
+      "page": "u-app-least-squares.html",
+      "viewport": "390x844",
+      "ok": true,
+      "detail": "无 JS 时工具/进度/遮罩/关闭按钮隐藏，主内容与 noscript 提示可见，目录可用、布局无溢出、公式/图可供阅读（details.sol 6 个（首个已展开并收起）；details.ext 1 个（首个已展开并收起））。 侧栏静态显示，position:static。"
+    },
+    {
+      "stage": "browser",
+      "check": "单页离线复制",
+      "page": "index.html",
+      "viewport": "1440x900",
+      "ok": true,
+      "detail": "仅复制此 HTML 到独立临时目录后：内联 CSS（sticky 顶栏、--fs）、字号 JS（17→18→17）、公式、图片与响应式布局仍正常；无外部请求、额外本地资源请求或 console 错误。"
+    },
+    {
+      "stage": "browser",
+      "check": "单页离线复制",
+      "page": "u1-1-vectors.html",
+      "viewport": "390x844",
+      "ok": true,
+      "detail": "仅复制此 HTML 到独立临时目录后：内联 CSS（sticky 顶栏、--fs）、字号 JS（17→18→17）、公式、图片与响应式布局仍正常；无外部请求、额外本地资源请求或 console 错误。"
+    },
+    {
+      "stage": "browser",
+      "check": "单页离线复制",
+      "page": "u1-1-vectors.html",
+      "viewport": "1440x900",
+      "ok": true,
+      "detail": "仅复制此 HTML 到独立临时目录后：内联 CSS（sticky 顶栏、--fs）、字号 JS（17→18→17）、公式、图片与响应式布局仍正常；无外部请求、额外本地资源请求或 console 错误。"
+    }
+  ],
+  "summary": {
+    "checks": 125,
+    "failed": 0,
+    "static_checks": 8,
+    "static_failed": 0,
+    "browser_checks": 117,
+    "browser_failed": 0
+  },
+  "limitations": [
+    "自动检查验证的是生成 HTML 的结构、交互与离线行为，不判断教材正文、题库、OCR 识别、图形几何关系或授权/使用权的正确性；仍需人工复核。",
+    "浏览器实测仅在 Playwright 驱动的 Chromium 内核无头模式下完成；未覆盖 Firefox、Safari、真实手机或真实屏幕阅读器。",
+    "可访问性自动检查覆盖 lang/title、ARIA 状态、焦点恢复与焦点围栏、键盘快捷键和可见控件触控尺寸，不等同于完整 WCAG/读屏测试。",
+    "触控目标抽查页面可见控件（按钮、summary、品牌、目录/分页/顶部/单元/许可入口等）及打开的抽屉，不检查正文行内链接或其他不可见控件。",
+    "单页离线复制只抽查索引页和一个单元页，并且只复制单个 HTML 文件；不等同于所有页面或整个站点目录的分发测试。"
+  ],
+  "build_warning_count": 0,
+  "extra_html_not_verified": []
+}

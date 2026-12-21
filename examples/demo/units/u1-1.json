@@ -1,0 +1,132 @@
+{
+  "id": "u1-1",
+  "kind": "section",
+  "number": "1.1",
+  "title": "向量与线性组合",
+  "file": "u1-1-vectors.html",
+  "chapter": {
+    "id": "ch1",
+    "label": "第 1 章",
+    "title": "向量、矩阵与线性方程组",
+    "review_required": true
+  },
+  "sections": [
+    {
+      "number": "1.1",
+      "title": "向量与线性组合",
+      "printed_pages": "3-5",
+      "pdf_pages": "4-6"
+    }
+  ],
+  "printed_pages": "3-5",
+  "pdf_pages": "4-6",
+  "estimated_minutes": 20,
+  "subtitle": "用几何直观理解方程 $A x = b$",
+  "goals": [
+    "能写出两个向量的线性组合，并说明其几何意义。",
+    "理解矩阵方程 $A x = b$ 与列向量线性组合的等价性。",
+    "能在 $\\R^2$ 中判断一个向量是否属于给定向量组的生成空间。"
+  ],
+  "lead": "<p>本单元从平面向量出发，把“解方程组”改写为“寻找线性组合的系数”。下面的原书摘录、例题和页码都是合成内容，用来演示学习页的结构。</p>",
+  "blocks": [
+    {
+      "kind": "text",
+      "title": "从坐标到线性组合",
+      "body": "<p>设 $u=(1,2)$，$v=(2,1)$。给它们分别乘以 $2$ 和 $-1$ 再相加，得到线性组合 $2u-v$：</p>\n<div class=\"formula-block\">$$2u-v=2\\begin{pmatrix}1\\\\2\\end{pmatrix}-\\begin{pmatrix}2\\\\1\\end{pmatrix}=\\begin{pmatrix}0\\\\3\\end{pmatrix}.$$</div>\n<p>一般情况下，给定 $\\R^n$ 中的向量 $a_1,\\dots,a_k$ 与系数 $x_1,\\dots,x_k$，称 $x_1a_1+\\cdots+x_ka_k$ 为它们的线性组合。把所有可能的线性组合收集起来，就得到这些向量张成的集合。</p>\n<p>注意下面的图示是编者为演示绘制的，不是原书插图。</p>\n<figure class=\"fig\"><img src=\"assets/matrix-transform.png\" alt=\"单位正方形在线性变换下变成平行四边形的网格图\"><figcaption>图 1-1：矩阵 $A=\\begin{pmatrix}1.6&amp;0.6\\\\0.6&amp;1.1\\end{pmatrix}$ 将单位正方形变成平行四边形。图中虚线是原正方形，实线是像。</figcaption></figure>"
+    },
+    {
+      "kind": "definition",
+      "title": "列空间与生成空间",
+      "label": "定义 1.1",
+      "origin": "textbook",
+      "printed_pages": "3",
+      "pdf_pages": "4",
+      "body": "<p>设 $A$ 是 $m\\times n$ 矩阵，记它的列向量为 $a_1,\\dots,a_n\\in\\R^m$。所有线性组合 $x_1a_1+\\cdots+x_na_n$ 组成的集合称为 $A$ 的列空间（或这些列向量的生成空间），记作 $\\operatorname{Col}(A)$：</p>\n<p>$$\\operatorname{Col}(A)=\\{A x:x\\in\\R^n\\}.$$</p>\n<p>因此，方程 $Ax=b$ 有解，当且仅当 $b\\in\\operatorname{Col}(A)$。</p>"
+    },
+    {
+      "kind": "example",
+      "title": "判断向量是否可表示",
+      "label": "例 1.1",
+      "origin": "textbook",
+      "printed_pages": "4",
+      "pdf_pages": "5",
+      "lead": "<p>先看一个可以直接解出系数的例子。</p>",
+      "body": "<p>判断 $b=(3,4)$ 是否可以写成 $u=(1,1)$ 与 $v=(1,-1)$ 的线性组合。</p>\n<p><strong>解：</strong>设 $b=xu+yv$，比较两个坐标得</p>\n<p>$$\\begin{cases}x+y=3,\\\\ x-y=4,\\end{cases}\\qquad\\Rightarrow\\qquad x=\\frac72,\\quad y=-\\frac12.$$</p>\n<p>所以 $b=\\frac72u-\\frac12v$，$b$ 确实在 $u,v$ 的生成空间中。几何上，两个不共线的向量张成整个平面。</p>\n<figure class=\"fig\"><img src=\"assets/vector-grid.svg\" alt=\"向量 u 与 v 张成的平行四边形及其对角线 u+v 的示意图\"><figcaption>图 1-2：以 $u$ 和 $v$ 为邻边的平行四边形；虚线给出 $u+v$。本图由 SVG 文件内嵌到页面中。</figcaption></figure>"
+    },
+    {
+      "kind": "check",
+      "title": "即时小检",
+      "items": [
+        {
+          "type": "judge",
+          "prompt": "<p>若 $b$ 是 $A$ 的列向量的线性组合，则方程 $Ax=b$ 有解。</p>",
+          "answer": "<p>正确。按列分块 $A=[a_1\\ \\cdots\\ a_n]$，则 $Ax=x_1a_1+\\cdots+x_na_n$。所以 $b$ 能由这些列线性表示，等价于存在系数向量 $x$ 使 $Ax=b$。</p>"
+        },
+        {
+          "type": "fill",
+          "prompt": "<p>设 $u=(1,2)$，$v=(2,1)$。把 $xu+yv$ 写成矩阵乘向量的形式时，这个矩阵的两列依次是 ______ 和 ______。</p>",
+          "answer": "<p>依次是 $u=(1,2)$ 与 $v=(2,1)$，即 $\\begin{pmatrix}1&amp;2\\\\2&amp;1\\end{pmatrix}\\begin{pmatrix}x\\\\y\\end{pmatrix}$。</p>"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "title": "节末自测",
+      "items": [
+        {
+          "type": "choice",
+          "prompt": "<p>设 $u=(1,2)$，$v=(2,4)$。下列哪个向量<strong>不</strong>属于 $\\{xu+yv:x,y\\in\\R\\}$？</p>",
+          "options": [
+            "$(1,2)$",
+            "$(3,6)$",
+            "$(2,1)$",
+            "$(0,0)$"
+          ],
+          "answer_source": "原书习题参考答案（合成示例）",
+          "answer": "<p>选 C。因为 $v=2u$，所以 $xu+yv=(x+2y)u=(x+2y)(1,2)$，所有向量的第二个坐标都是第一个坐标的 $2$ 倍。$(2,1)$ 不满足 $1=2\\cdot2$，故不在该集合中。</p>"
+        },
+        {
+          "type": "choice",
+          "prompt": "<p>设 $A=\\begin{pmatrix}1&amp;2\\\\2&amp;4\\end{pmatrix}$。关于方程 $Ax=b$，下列说法正确的是哪一项？</p>",
+          "options": [
+            "对任意 $b\\in\\R^2$ 都有解",
+            "只有 $b\\in\\{(t,2t):t\\in\\R\\}$ 时有解",
+            "对任意 $b$ 都无解",
+            "只有 $b=(0,0)$ 时有解"
+          ],
+          "answer": "<p>选 B。$A$ 的两列是 $(1,2)$ 与 $(2,4)=2(1,2)$，所以列空间是直线 $\\{(t,2t):t\\in\\R\\}$。例如 $b=(2,1)$ 不在其中，方程无解。</p>"
+        }
+      ]
+    },
+    {
+      "kind": "exercise",
+      "title": "教材习题",
+      "label": "习题 1.1",
+      "items": [
+        {
+          "type": "calc",
+          "label": "1.1.1",
+          "prompt": "<p>设 $u=(1,1)$，$v=(1,-1)$，$w=(4,2)$。把 $w$ 写成 $u,v$ 的线性组合。</p>",
+          "answer_source": "原书习题答案（合成示例）",
+          "hint": "<p>设 $w=xu+yv$，分别观察两个坐标。</p>",
+          "answer": "<p>设 $(4,2)=x(1,1)+y(1,-1)=(x+y,x-y)$。则 $x+y=4$，$x-y=2$，解得 $x=3$，$y=1$。所以 $w=3u+v$。</p>"
+        },
+        {
+          "type": "proof",
+          "label": "1.1.2",
+          "prompt": "<p>设 $A$ 是 $m\\times n$ 矩阵。证明：方程 $Ax=b$ 有解，当且仅当 $b$ 是 $A$ 的列向量的线性组合。</p>",
+          "answer": "<p>把 $A$ 按列写成 $A=[a_1\\ \\cdots\\ a_n]$，$x=(x_1,\\dots,x_n)^T$。由矩阵乘法的定义，$Ax=x_1a_1+\\cdots+x_na_n$。于是存在 $x\\in\\R^n$ 使 $Ax=b$，当且仅当存在系数 $x_1,\\dots,x_n$ 使 $b=x_1a_1+\\cdots+x_na_n$，这正是“$b$ 是列向量的线性组合”的定义。</p>"
+        }
+      ]
+    },
+    {
+      "kind": "extension",
+      "title": "相容性与列空间",
+      "origin": "textbook",
+      "printed_pages": "5",
+      "pdf_pages": "6",
+      "source": "原书第 1.1 节“拓展阅读”（合成示例）",
+      "body": "<p>若把 $A$ 的列空间记作 $\\operatorname{Col}(A)$，那么“$Ax=b$ 有解”可以一句话概括为 $b\\in\\operatorname{Col}(A)$。当 $\\operatorname{Col}(A)=\\R^m$ 时，称 $A$ 行满秩，此时对任意 $b\\in\\R^m$ 方程都有解。</p>\n<p>仅知道列空间还不够：当方程有解时，解的集合是 $x_0+\\ker(A)$。下一节把矩阵作为线性变换来研究时，我们会再次遇到“存在性”和“唯一性”这两个不同的问题。</p>"
+    }
+  ]
+}

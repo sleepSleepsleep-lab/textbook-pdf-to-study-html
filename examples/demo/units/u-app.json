@@ -1,0 +1,121 @@
+{
+  "id": "u-app",
+  "kind": "section",
+  "number": "附录 A",
+  "title": "最小二乘与投影（编者拓展）",
+  "file": "u-app-least-squares.html",
+  "sections": [
+    {
+      "number": "A.1",
+      "title": "正交投影与最小二乘",
+      "printed_pages": "A-1",
+      "pdf_pages": "21"
+    }
+  ],
+  "printed_pages": "A-1",
+  "pdf_pages": "21",
+  "estimated_minutes": 15,
+  "subtitle": "当方程无解时，退而求“最接近”的解",
+  "goals": [
+    "理解正交投影与最小二乘问题之间的联系。",
+    "会写出并解释正规方程 $A^T A x=A^T b$。",
+    "知道本单元是编者拓展，不属于前两章的原书章节。"
+  ],
+  "lead": "<p>这个单元没有填写 chapter，用来演示“未归章”的学习单元如何出现在总目录中。它属于编者拓展，全部内容为合成示例，不假定任何原书章节。</p>",
+  "blocks": [
+    {
+      "kind": "text",
+      "title": "从矛盾方程到最小二乘",
+      "body": "<p>当 $b$ 不在 $A$ 的列空间中时，方程 $Ax=b$ 无解。最小二乘的想法是改找 $x$，使残差 $b-Ax$ 的长度最小：</p>\n<p>$$\\hat x=\\arg\\min_x\\|b-Ax\\|_2^2.$$</p>\n<p>几何上，$A\\hat x$ 是 $b$ 在列空间 $\\operatorname{Col}(A)$ 上的正交投影 $p$，而 $b-p$ 垂直于整个列空间。下图用一条直线代替一般子空间来直观展示这一条件。</p>\n<figure class=\"fig\">\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\" role=\"img\" aria-labelledby=\"ls-title ls-desc\">\n<title id=\"ls-title\">向量到子空间的正交投影</title>\n<desc id=\"ls-desc\">向量 b 到由 u 张成的直线上的投影 p，残差 b 减 p 与直线垂直。</desc>\n<defs>\n<linearGradient id=\"ls-grad\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\">\n<stop offset=\"0\" stop-color=\"#eef6fb\"/>\n<stop offset=\"1\" stop-color=\"#f9fbfc\"/>\n</linearGradient>\n<marker id=\"ls-arrow\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n<path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"#315b8a\"/>\n</marker>\n</defs>\n<rect x=\"0\" y=\"0\" width=\"360\" height=\"200\" rx=\"10\" fill=\"url(#ls-grad)\"/>\n<line x1=\"36\" y1=\"158\" x2=\"330\" y2=\"158\" stroke=\"#9aa6b2\" stroke-width=\"2\" marker-end=\"url(#ls-arrow)\"/>\n<line x1=\"84\" y1=\"154\" x2=\"300\" y2=\"51\" stroke=\"#b23a48\" stroke-width=\"2.2\" marker-end=\"url(#ls-arrow)\"/>\n<path d=\"M164 115 L208 93\" fill=\"none\" stroke=\"#2e7d55\" stroke-width=\"2.2\" stroke-dasharray=\"6 5\" marker-end=\"url(#ls-arrow)\"/>\n<line x1=\"212\" y1=\"98\" x2=\"236\" y2=\"135\" stroke=\"#7b8794\" stroke-width=\"1.6\" stroke-dasharray=\"4 4\"/>\n<text x=\"252\" y=\"54\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#b23a48\">b</text>\n<text x=\"215\" y=\"92\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2e7d55\">b − p</text>\n<text x=\"303\" y=\"52\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#5b6570\">span(u)</text>\n<text x=\"108\" y=\"180\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#5b6570\">残差与投影方向垂直时，距离最小</text>\n</svg>\n<figcaption>图 A-1：正交投影示意（编者绘制）。投影点 $p$ 由 $b-p$ 垂直于子空间确定。</figcaption>\n</figure>\n<p>由于 $b-p\\perp\\operatorname{Col}(A)$，对任意 $z\\in\\R^n$ 都有 $A^T(b-A\\hat x)\\cdot z=0$，即 $A^T(b-A\\hat x)=0$。于是得到正规方程 $A^TAx=A^Tb$。</p>"
+    },
+    {
+      "kind": "note",
+      "title": "编者说明",
+      "body": "<p>本节内容是编者把线性代数课程中常见的拓展话题整理成的合成学习单元，目的只是演示“附录”“编者拓展”和“未归章”元数据在页面上的呈现方式。它不是任何真实教材的附录，也不应与前两章的原书页码混用。</p>\n<p>页面中采用“附录 A”与“PDF 第 21 页”这样的模拟页码，是为了演示字母与数字混合的页码书写；这些数字并不对应真实的 PDF 页数。</p>"
+    },
+    {
+      "kind": "custom",
+      "title": "正规方程与最小二乘解",
+      "label": "编者补充 A.1",
+      "body": "<p>若 $A$ 的列向量线性无关，则 $A^TA$ 可逆，最小二乘解唯一，且</p>\n<p>$$\\hat x=(A^TA)^{-1}A^Tb.$$</p>\n<p>如果 $A$ 的列向量线性相关，那么 $A^TA$ 不可逆，最小二乘解可能不唯一，但投影向量 $A\\hat x$ 仍由 $b$ 与列空间唯一确定。这说明“最小二乘解”和“最小二乘投影”是两个需要区分的对象。</p>"
+    },
+    {
+      "kind": "check",
+      "title": "即时小检",
+      "items": [
+        {
+          "type": "choice",
+          "prompt": "<p>关于最小二乘投影 $p=A\\hat x$，下列说法正确的是哪一项？</p>",
+          "options": [
+            "$p$ 是 $b$ 在列空间上的正交投影，$b-p$ 垂直于列空间",
+            "$p$ 是 $b$ 在零空间上的正交投影",
+            "$p$ 等于 $b$ 当且仅当 $A=0$",
+            "$b-p$ 一定平行于列空间"
+          ],
+          "answer": "<p>选 A。最小二乘最小化点到列空间的距离，取得最小值的点正是正交投影；残差与列空间正交。</p>"
+        },
+        {
+          "type": "fill",
+          "prompt": "<p>最小二乘解满足的正规方程是 ______。</p>",
+          "answer": "<p>$A^TAx=A^Tb$。它来自残差 $b-Ax$ 与 $A$ 的每一列都正交。</p>"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "title": "节末自测",
+      "items": [
+        {
+          "type": "choice",
+          "prompt": "<p>若 $A$ 的列向量线性无关，则 $A^TA$ 的性质是？</p>",
+          "options": [
+            "可逆",
+            "一定不可逆",
+            "可能是零矩阵",
+            "不一定是方阵"
+          ],
+          "answer_source": "编者解析",
+          "answer": "<p>选 A。列满秩时 $A^TA$ 可逆，最小二乘解唯一。注意 $A^TA$ 一定是方阵。</p>"
+        },
+        {
+          "type": "choice",
+          "prompt": "<p>若 $b$ 已经属于 $A$ 的列空间，那么最小二乘残差 $b-A\\hat x$ 的范数等于多少？</p>",
+          "options": [
+            "$0$",
+            "$1$",
+            "$\\|b\\|$",
+            "无法确定"
+          ],
+          "answer": "<p>选 A。既然 $b$ 已在列空间中，方程 $Ax=b$ 有解，最小二乘解就是其中任意一个解，残差为零。</p>"
+        }
+      ]
+    },
+    {
+      "kind": "exercise",
+      "title": "拓展练习",
+      "label": "习题 A.1",
+      "items": [
+        {
+          "type": "calc",
+          "label": "A.1.1",
+          "prompt": "<p>设 $A=\\begin{pmatrix}1\\\\1\\end{pmatrix}$，$b=\\begin{pmatrix}1\\\\3\\end{pmatrix}$。求最小二乘解 $\\hat x$ 与投影 $p=A\\hat x$。</p>",
+          "answer_source": "编者解析",
+          "answer": "<p>$A^TA=2$，$A^Tb=4$，所以 $\\hat x=2$。投影 $p=A\\hat x=\\begin{pmatrix}2\\\\2\\end{pmatrix}$，残差 $b-p=\\begin{pmatrix}-1\\\\1\\end{pmatrix}$ 与列向量 $(1,1)$ 正交。</p>"
+        },
+        {
+          "type": "proof",
+          "label": "A.1.2",
+          "prompt": "<p>证明正规方程 $A^TAx=A^Tb$：最小二乘残差 $b-A\\hat x$ 必须与 $A$ 的每一列正交。</p>",
+          "answer": "<p>令 $f(x)=\\|b-Ax\\|^2$ 并求导，得梯度 $2A^T(Ax-b)$。极小值点满足梯度为零，即 $A^TA\\hat x=A^Tb$。反过来，若 $\\hat x$ 满足该方程，则对任意 $h$，</p>\n<p>$$\\|b-A(\\hat x+h)\\|^2=\\|b-A\\hat x\\|^2-2h^TA^T(b-A\\hat x)+\\|Ah\\|^2=\\|b-A\\hat x\\|^2+\\|Ah\\|^2\\ge\\|b-A\\hat x\\|^2,$$</p>\n<p>所以 $\\hat x$ 确实使残差平方和最小。</p>"
+        }
+      ]
+    },
+    {
+      "kind": "extension",
+      "title": "为什么投影矩阵是对称的",
+      "origin": "editor",
+      "source": "编者补充（无原书页码）：正交投影的几何性质",
+      "body": "<p>当 $A$ 的列向量线性无关时，投影矩阵 $P=A(A^TA)^{-1}A^T$ 满足 $P^T=P$ 与 $P^2=P$。第一条来自转置公式，第二条来自</p>\n<p>$$P^2=A(A^TA)^{-1}(A^TA)(A^TA)^{-1}A^T=A(A^TA)^{-1}A^T=P.$$</p>\n<p>反过来，若一个矩阵同时满足这两个条件且对应到正交投影，就可以用它们检查最小二乘计算中的投影是否合理。</p>"
+    }
+  ]
+}

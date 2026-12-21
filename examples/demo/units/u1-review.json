@@ -1,0 +1,87 @@
+{
+  "id": "u1-review",
+  "kind": "chapter-review",
+  "number": "复习 1",
+  "title": "第 1 章章末复习",
+  "file": "u1-review.html",
+  "chapter": {
+    "id": "ch1",
+    "label": "第 1 章",
+    "title": "向量、矩阵与线性方程组",
+    "review_required": true
+  },
+  "sections": [
+    {
+      "number": "1.1",
+      "title": "向量与线性组合",
+      "printed_pages": "3-5",
+      "pdf_pages": "4-6"
+    },
+    {
+      "number": "1.2",
+      "title": "矩阵运算与逆矩阵",
+      "printed_pages": "6-7",
+      "pdf_pages": "7-8"
+    }
+  ],
+  "printed_pages": "8-9",
+  "pdf_pages": "9-10",
+  "estimated_minutes": 25,
+  "subtitle": "用四种角色把本章知识串起来",
+  "goals": [
+    "把线性组合、矩阵方程与可逆性组织成一张概念图。",
+    "识别方程 $Ax=b$ 讨论中的常见误区。",
+    "用综合自测检查本章核心结论是否真正掌握。"
+  ],
+  "lead": "<p>本章末复习把“存在性”“计算”和“唯一性”放在一起。四张卡片分别承担知识地图、易错辨析、综合自测与复习清单的角色；它们都是编者整理，不是原书章节。</p>",
+  "blocks": [
+    {
+      "kind": "note",
+      "title": "本章知识地图",
+      "role": "knowledge-map",
+      "body": "<ol>\n<li><strong>线性组合与列空间：</strong>$Ax=b$ 有解 $\\iff b$ 是 $A$ 的列向量的线性组合。</li>\n<li><strong>矩阵运算：</strong>矩阵乘法满足结合律与分配律，但一般不满足交换律；$A^{-1}$ 若存在则唯一。</li>\n<li><strong>可逆性与消去：</strong>若 $A$ 可逆，则 $Ax=b$ 对任意 $b$ 有唯一解 $x=A^{-1}b$。</li>\n<li><strong>后续连接：</strong>第 2 章将用特征值与特征向量研究矩阵的结构，其中仍会反复使用“存在性/唯一性”的语言。</li>\n</ol>"
+    },
+    {
+      "kind": "warning",
+      "title": "本章常见误区",
+      "role": "pitfalls",
+      "body": "<ul>\n<li><strong>把“有解”与“唯一解”混为一谈。</strong>$A$ 的列向量线性无关只保证解至多一个；要保证对任意 $b$ 都有解，还需列空间等于整个 $\\R^m$。</li>\n<li><strong>把线性相关当作永远无解。</strong>例如 $A=\\begin{pmatrix}1&amp;1\\\\1&amp;1\\end{pmatrix}$ 的列空间是一条直线，落在该直线上的 $b$ 仍有解，只是解不唯一。</li>\n<li><strong>忘记逆矩阵存在的前提。</strong>逆矩阵只对方阵讨论；二阶公式中的分母 $ad-bc$ 必须非零。</li>\n<li><strong>误以为 $AB=0$ 就一定 $A=0$ 或 $B=0$。</strong>零因子在矩阵环中很常见。</li>\n</ul>"
+    },
+    {
+      "kind": "quiz",
+      "title": "综合自测",
+      "role": "quiz",
+      "items": [
+        {
+          "type": "choice",
+          "prompt": "<p>关于方程 $Ax=b$，下列哪项与“$b$ 是 $A$ 的列向量的线性组合”等价？</p>",
+          "options": [
+            "$Ax=b$ 有解",
+            "$b$ 是 $A$ 的行向量的线性组合",
+            "$A$ 的行数等于 $b$ 的分量个数",
+            "$A$ 可逆"
+          ],
+          "answer_source": "原书章末复习题答案（合成示例）",
+          "answer": "<p>选 A。由 $Ax=x_1a_1+\\cdots+x_na_n$，$Ax=b$ 有解恰好意味着 $b$ 能由 $A$ 的列向量线性表示；$b$ 与 $A$ 的行向量没有这种直接关系。</p>"
+        },
+        {
+          "type": "choice",
+          "prompt": "<p>设 $A$ 可逆。下列关于方程 $Ax=0$ 的说法，哪一项正确？</p>",
+          "options": [
+            "只有零解 $x=0$",
+            "有无穷多个解",
+            "没有解",
+            "是否有解取决于 $A$ 是否对称"
+          ],
+          "answer": "<p>选 A。在 $Ax=0$ 两边左乘 $A^{-1}$，得 $x=0$；所以只有零解。</p>"
+        }
+      ]
+    },
+    {
+      "kind": "summary",
+      "title": "复习核对清单",
+      "role": "checklist",
+      "body": "<ul>\n<li>我能用“列空间”解释 $Ax=b$ 何时有解。</li>\n<li>我能不查资料写出二阶矩阵的逆矩阵公式，并说出使用条件。</li>\n<li>我记得矩阵乘法不满足交换律，并能举出反例。</li>\n<li>我能说明“有解”“唯一解”“无穷多解”各自的含义。</li>\n<li>我完成并核对了本章自测与习题；若有疑问，已标记出来向教师求助。</li>\n</ul>\n<p>核对后如果仍有模糊之处，请回到 §1.1 的列空间解释与 §1.2 的可逆性定义重新阅读，再做一次自测。</p>"
+    }
+  ]
+}

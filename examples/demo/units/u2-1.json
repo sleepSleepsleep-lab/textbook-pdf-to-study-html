@@ -1,0 +1,211 @@
+{
+  "id": "u2-1",
+  "kind": "merged",
+  "number": "2.1",
+  "title": "特征值、特征向量与对角化",
+  "file": "u2-1-eigen.html",
+  "chapter": {
+    "id": "ch2",
+    "label": "第 2 章",
+    "title": "特征值与对角化",
+    "review_required": false
+  },
+  "sections": [
+    {
+      "number": "2.1",
+      "title": "特征值与特征向量",
+      "printed_pages": "12-14",
+      "pdf_pages": "15-17"
+    },
+    {
+      "number": "2.2",
+      "title": "矩阵对角化",
+      "printed_pages": "15-17",
+      "pdf_pages": "18-20"
+    }
+  ],
+  "printed_pages": "12-17",
+  "pdf_pages": "15-20",
+  "estimated_minutes": 35,
+  "subtitle": "把矩阵化为对角形，理解它的“纯伸缩方向”",
+  "goals": [
+    "掌握特征值与特征向量的定义，能求 $2\\times2$ 矩阵的特征值。",
+    "理解矩阵可对角化的特征向量判据，并会写出对角化分解。",
+    "知道 $A^k=P D^k P^{-1}$ 的计算思路，并能辨析常见误区。"
+  ],
+  "lead": "<p>本单元合并 §2.1 与 §2.2。第 1 部分先建立特征值与特征向量，第 2 部分给出对角化条件与计算步骤；每部分各有自己的即时小检和节末自测。</p>",
+  "blocks": [
+    {
+      "kind": "part",
+      "title": "特征值与特征向量",
+      "section": "2.1",
+      "body": "<p>先考察矩阵作用在哪些向量上只会产生伸缩、不改变方向。这是本单元的第一条主线。</p>"
+    },
+    {
+      "kind": "definition",
+      "title": "特征值与特征向量",
+      "label": "定义 2.1",
+      "origin": "textbook",
+      "printed_pages": "12",
+      "pdf_pages": "15",
+      "body": "<p>设 $A$ 为 $n$ 阶方阵。若存在数 $\\lambda$ 与非零向量 $x$ 使</p>\n<p>$$Ax=\\lambda x,$$</p>\n<p>则称 $\\lambda$ 是 $A$ 的特征值，$x$ 是对应于 $\\lambda$ 的特征向量。注意特征向量必须非零；特征值可以是实数，也可以在一般数域中考虑。</p>\n<p>把等式改写为 $(A-\\lambda I)x=0$，可见 $x\\ne0$ 存在当且仅当 $\\det(A-\\lambda I)=0$。</p>"
+    },
+    {
+      "kind": "example",
+      "title": "求二阶矩阵的特征值",
+      "label": "例 2.1",
+      "origin": "textbook",
+      "printed_pages": "12",
+      "pdf_pages": "15",
+      "body": "<p>求 $A=\\begin{pmatrix}2&amp;1\\\\1&amp;2\\end{pmatrix}$ 的特征值与特征向量。</p>\n<p>$$\\det(A-\\lambda I)=\\begin{vmatrix}2-\\lambda&amp;1\\\\1&amp;2-\\lambda\\end{vmatrix}=(2-\\lambda)^2-1=(\\lambda-1)(\\lambda-3),$$</p>\n<p>所以特征值为 $1$ 与 $3$。当 $\\lambda=3$ 时解 $(A-3I)x=0$，得 $x_1=x_2$，可取特征向量 $(1,1)$；当 $\\lambda=1$ 时解 $(A-I)x=0$，得 $x_1=-x_2$，可取 $(1,-1)$。</p>"
+    },
+    {
+      "kind": "proof",
+      "title": "特征向量的倍数仍是特征向量",
+      "origin": "textbook",
+      "printed_pages": "13",
+      "pdf_pages": "16",
+      "body": "<p>设 $x$ 是 $A$ 的属于特征值 $\\lambda$ 的特征向量，$c\\ne0$ 是数。因为 $x\\ne0$，所以 $cx\\ne0$；并且</p>\n<p>$$A(cx)=c(Ax)=c(\\lambda x)=\\lambda(cx).$$</p>\n<p>因此 $cx$ 也是 $A$ 的属于 $\\lambda$ 的特征向量。这个结论说明特征向量不是唯一的，但每个特征向量只对应一个特征值。</p>"
+    },
+    {
+      "kind": "check",
+      "title": "即时小检：特征值",
+      "items": [
+        {
+          "type": "judge",
+          "prompt": "<p>若存在某个向量 $x$ 与数 $\\lambda$ 使 $Ax=\\lambda x$，则 $x$ 一定是 $A$ 的特征向量。</p>",
+          "answer": "<p>错误。特征向量还要求 $x\\ne0$。取 $x=0$，则 $A0=\\lambda0$ 对任意 $\\lambda$ 都成立，但零向量不是特征向量。</p>"
+        },
+        {
+          "type": "fill",
+          "prompt": "<p>例 2.1 中矩阵 $A=\\begin{pmatrix}2&amp;1\\\\1&amp;2\\end{pmatrix}$ 的两个特征值是 ______。</p>",
+          "answer": "<p>$1$ 与 $3$。</p>"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "title": "2.1 节末自测",
+      "items": [
+        {
+          "type": "choice",
+          "prompt": "<p>上三角矩阵 $A=\\begin{pmatrix}3&amp;4\\\\0&amp;5\\end{pmatrix}$ 的特征值是下列哪一组？</p>",
+          "options": [
+            "$3,4$",
+            "$3,5$",
+            "$4,5$",
+            "$0,5$"
+          ],
+          "answer_source": "原书习题参考答案（合成示例）",
+          "answer": "<p>选 B。$\\det(A-\\lambda I)=(3-\\lambda)(5-\\lambda)$，所以特征值为 $3$ 与 $5$。对角元不受上方非零元素影响。</p>"
+        },
+        {
+          "type": "choice",
+          "prompt": "<p>矩阵 $A=\\begin{pmatrix}2&amp;0\\\\0&amp;3\\end{pmatrix}$ 的属于特征值 $2$ 的一个特征向量是？</p>",
+          "options": [
+            "$(1,0)$",
+            "$(0,1)$",
+            "$(1,1)$",
+            "$(0,0)$"
+          ],
+          "answer": "<p>选 A。$A(1,0)=(2,0)=2(1,0)$；$(0,1)$ 属于特征值 $3$，$(1,1)$ 不是特征向量，零向量不允许作为特征向量。</p>"
+        }
+      ]
+    },
+    {
+      "kind": "part",
+      "title": "矩阵对角化",
+      "section": "2.2",
+      "body": "<p>有了 $n$ 个线性无关的特征向量，就能把矩阵化为对角形。</p>"
+    },
+    {
+      "kind": "theorem",
+      "title": "可对角化的特征向量判据",
+      "label": "定理 2.2",
+      "origin": "textbook",
+      "printed_pages": "15",
+      "pdf_pages": "18",
+      "body": "<p>设 $A$ 为 $n$ 阶方阵。则 $A$ 可对角化，当且仅当 $A$ 有 $n$ 个线性无关的特征向量。</p>"
+    },
+    {
+      "kind": "text",
+      "title": "对角化的计算步骤",
+      "body": "<p>若 $A$ 有 $n$ 个线性无关的特征向量 $p_1,\\dots,p_n$，对应特征值 $\\lambda_1,\\dots,\\lambda_n$，令 $P=[p_1\\ \\cdots\\ p_n]$，$D=\\operatorname{diag}(\\lambda_1,\\dots,\\lambda_n)$，则</p>\n<p>$$AP=PD,\\qquad A=PDP^{-1}.$$</p>\n<ol>\n<li>解特征方程 $\\det(A-\\lambda I)=0$，求出所有特征值。</li>\n<li>对每个特征值解 $(A-\\lambda I)x=0$，尽量选出线性无关的特征向量。</li>\n<li>凑满 $n$ 个线性无关特征向量后组成 $P$，并把相应的特征值放在 $D$ 的对角线上。</li>\n</ol>\n<p>特别地，如果 $n$ 阶矩阵有 $n$ 个互不相同的特征值，那么它一定可对角化。</p>"
+    },
+    {
+      "kind": "check",
+      "title": "即时小检：对角化",
+      "items": [
+        {
+          "type": "judge",
+          "prompt": "<p>若 $n$ 阶矩阵 $A$ 有 $n$ 个互不相同的特征值，则 $A$ 可对角化。</p>",
+          "answer": "<p>正确。属于不同特征值的特征向量线性无关，所以有 $n$ 个线性无关的特征向量，由定理 2.2 可对角化。</p>"
+        },
+        {
+          "type": "fill",
+          "prompt": "<p>若 $A=PDP^{-1}$，则 $A^k=$ ______（正整数 $k$）。</p>",
+          "answer": "<p>$A^k=P D^k P^{-1}$，因为 $P^{-1}P$ 在中间逐次抵消。</p>"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "title": "2.2 节末自测",
+      "items": [
+        {
+          "type": "choice",
+          "prompt": "<p>设 $A=PDP^{-1}$，其中 $D=\\operatorname{diag}(2,3)$。矩阵 $A$ 的特征值是下列哪一组？</p>",
+          "options": [
+            "$2,3$",
+            "$2,2$",
+            "$3,3$",
+            "$0,5$"
+          ],
+          "answer_source": "原书习题参考答案（合成示例）",
+          "answer": "<p>选 A。相似变换保持特征值；$A$ 与对角矩阵 $D$ 相似，所以特征值为 $D$ 的两个对角元 $2,3$。</p>"
+        },
+        {
+          "type": "choice",
+          "prompt": "<p>下列哪项条件能保证二阶实矩阵 $A$ 可对角化？</p>",
+          "options": [
+            "$A$ 有两个互不相同的实特征值",
+            "$A$ 的两个特征值相等",
+            "$\\det A=0$",
+            "$\\operatorname{tr}A=0$"
+          ],
+          "answer": "<p>选 A。有两个互异特征值就有两个线性无关的特征向量，从而可对角化。其他条件都不能保证。</p>"
+        }
+      ]
+    },
+    {
+      "kind": "exercise",
+      "title": "教材习题",
+      "label": "习题 2.1–2.2",
+      "items": [
+        {
+          "type": "calc",
+          "label": "2.1.1",
+          "prompt": "<p>求 $A=\\begin{pmatrix}4&amp;1\\\\2&amp;3\\end{pmatrix}$ 的特征值。</p>",
+          "answer_source": "原书习题答案（合成示例）",
+          "hint": "<p>先算 $\\operatorname{tr}A$ 与 $\\det A$，再解特征方程。</p>",
+          "answer": "<p>$\\operatorname{tr}A=7$，$\\det A=12-2=10$，特征方程 $\\lambda^2-7\\lambda+10=0$，解得 $\\lambda=2$ 或 $5$。</p>"
+        },
+        {
+          "type": "proof",
+          "label": "2.2.1",
+          "prompt": "<p>设 $A=PDP^{-1}$ 可对角化，其中 $D$ 为对角矩阵。证明 $P$ 的每一列都是 $A$ 的特征向量。</p>",
+          "answer": "<p>把 $D$ 的对角元记为 $\\lambda_1,\\dots,\\lambda_n$，$P$ 的第 $j$ 列记为 $p_j$。由 $AP=PD$，比较第 $j$ 列得 $Ap_j=\\lambda_j p_j$。因为 $P$ 可逆，它的各列线性无关，特别地 $p_j\\ne0$。因此 $p_j$ 是 $A$ 的属于 $\\lambda_j$ 的特征向量。</p>"
+        }
+      ]
+    },
+    {
+      "kind": "extension",
+      "title": "特征值与矩阵的迹",
+      "origin": "textbook",
+      "printed_pages": "17",
+      "pdf_pages": "20",
+      "source": "原书第 2 章拓展阅读（合成示例）",
+      "body": "<p>对于二阶矩阵 $A=\\begin{pmatrix}a&amp;b\\\\c&amp;d\\end{pmatrix}$，特征多项式为 $\\lambda^2-(a+d)\\lambda+(ad-bc)$。因此两个特征值 $\\lambda_1,\\lambda_2$（按重数计）满足</p>\n<p>$$\\lambda_1+\\lambda_2=\\operatorname{tr}(A),\\qquad \\lambda_1\\lambda_2=\\det(A).$$</p>\n<p>这给出了一种快速检查特征值计算结果的方法：先看和与积是否与矩阵的迹、行列式一致，再决定是否回到方程重算。</p>"
+    }
+  ]
+}

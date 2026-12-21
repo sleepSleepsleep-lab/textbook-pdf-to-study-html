@@ -1,0 +1,7 @@
+﻿unit_id,kind,number,title,file,chapter_id,sections,pages,minutes,part,parts,no_exercises,block_count,block_kinds,item_count,item_types,review_roles,has_math,occurrences,unique_formulas,image_count,image_bytes,html_bytes,warnings
+u1-1,section,1.1,向量与线性组合,u1-1-vectors.html,ch1,1.1 向量与线性组合,3-5 / 4-6,20,,,false,7,text:1; definition:1; example:1; check:1; exercise:1; quiz:1; extension:1,6,choice:2; judge:1; fill:1; calc:1; proof:1,,true,105,69,2,28337,452552,
+u1-2a,split,1.2（上）,矩阵运算（上）,u1-2a-matrix.html,ch1,1.2 矩阵运算与逆矩阵,6-7 / 7-8,18,1,2,false,4,text:1; definition:1; example:1; check:1,2,judge:1; fill:1,,true,46,30,0,0,348124,
+u1-2b,split,1.2（下）,矩阵运算（下）,u1-2b-inverse.html,ch1,1.2 矩阵运算与逆矩阵,7-8 / 8-9,20,2,2,false,6,text:1; theorem:1; proof:1; check:1; exercise:1; quiz:1,6,choice:2; judge:1; fill:1; calc:1; thinking:1,,true,57,38,0,0,358677,
+u1-review,chapter-review,复习 1,第 1 章章末复习,u1-review.html,ch1,1.1 向量与线性组合; 1.2 矩阵运算与逆矩阵,8-9 / 9-10,25,,,false,4,note:1; warning:1; summary:1; quiz:1,2,choice:2,knowledge-map; pitfalls; quiz; checklist,true,41,15,0,0,308957,
+u2-1,merged,2.1,特征值、特征向量与对角化,u2-1-eigen.html,ch2,2.1 特征值与特征向量; 2.2 矩阵对角化,12-17 / 15-20,35,,,false,13,part:2; text:1; definition:1; theorem:1; example:1; proof:1; check:2; exercise:1; quiz:2; extension:1,10,choice:4; judge:2; fill:2; calc:1; proof:1,,true,141,76,0,0,427338,
+u-app,section,附录 A,最小二乘与投影（编者拓展）,u-app-least-squares.html,,A.1 正交投影与最小二乘,A-1 / 21,15,,,false,7,text:1; note:1; check:1; exercise:1; quiz:1; custom:1; extension:1,6,choice:3; fill:1; calc:1; proof:1,,true,76,42,0,0,376947,

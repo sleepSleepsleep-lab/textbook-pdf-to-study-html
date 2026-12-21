@@ -1,0 +1,73 @@
+{
+  "id": "u1-2a",
+  "kind": "split",
+  "number": "1.2（上）",
+  "title": "矩阵运算（上）",
+  "file": "u1-2a-matrix.html",
+  "chapter": {
+    "id": "ch1",
+    "label": "第 1 章",
+    "title": "向量、矩阵与线性方程组",
+    "review_required": true
+  },
+  "part": 1,
+  "parts": 2,
+  "sections": [
+    {
+      "number": "1.2",
+      "title": "矩阵运算与逆矩阵",
+      "printed_pages": "6-7",
+      "pdf_pages": "7-8"
+    }
+  ],
+  "printed_pages": "6-7",
+  "pdf_pages": "7-8",
+  "estimated_minutes": 18,
+  "subtitle": "从线性组合到矩阵乘法",
+  "goals": [
+    "熟练使用“列视角”和“行视角”理解矩阵乘法。",
+    "能计算两个 $2\\times2$ 矩阵的乘积，并检查维度是否匹配。",
+    "知道矩阵乘法一般不满足交换律。"
+  ],
+  "lead": "<p>这是拆分小节 §1.2 的第 1 部分。本部分先建立矩阵乘积的运算规则，逆矩阵与可逆条件放在下一部分。</p>",
+  "blocks": [
+    {
+      "kind": "text",
+      "title": "矩阵乘法的列视角",
+      "body": "<p>把矩阵相乘看成“对每一列分别作线性组合”。若 $B=[b_1\\ \\cdots\\ b_p]$，则</p>\n<p>$$AB=A[b_1\\ \\cdots\\ b_p]=[Ab_1\\ \\cdots\\ Ab_p].$$</p>\n<p>这个视角说明：$AB$ 的第 $j$ 列，正是用 $A$ 乘以 $B$ 的第 $j$ 列所得到的结果；因此 $A$ 的列数必须等于 $B$ 的行数。</p>\n<details class=\"inline-note\"><summary>维度检查的小技巧</summary><p>把矩阵形状写在旁边：$A$ 是 $m\\times n$，$B$ 是 $n\\times p$，相乘时中间的 $n$ 必须相同，结果形状为 $m\\times p$。本页中所有矩阵均为合成示例。</p></details>"
+    },
+    {
+      "kind": "definition",
+      "title": "矩阵乘积的定义",
+      "label": "定义 1.2",
+      "origin": "textbook",
+      "printed_pages": "6",
+      "pdf_pages": "7",
+      "body": "<p>设 $A=(a_{ik})$ 为 $m\\times n$ 矩阵，$B=(b_{kj})$ 为 $n\\times p$ 矩阵。定义乘积 $AB$ 为 $m\\times p$ 矩阵，其第 $(i,j)$ 个元素为</p>\n<p>$$(AB)_{ij}=\\sum_{k=1}^{n} a_{ik}b_{kj}.$$</p>\n<p>等价地，$AB$ 的第 $j$ 列等于 $A$ 乘以 $B$ 的第 $j$ 列。若 $B$ 只有一列，乘积就退化为矩阵与向量的乘法。</p>"
+    },
+    {
+      "kind": "example",
+      "title": "计算一个二阶乘积",
+      "label": "编者例 1.2",
+      "origin": "editor",
+      "lead": "<p>这是一个编者补充的计算示例，用来说明乘法规则；没有对应的原书页码。</p>",
+      "body": "<p>计算 $A=\\begin{pmatrix}1&amp;2\\\\0&amp;1\\end{pmatrix}$ 与 $B=\\begin{pmatrix}2&amp;1\\\\1&amp;1\\end{pmatrix}$ 的乘积。</p>\n<p>$$AB=\\begin{pmatrix}1\\cdot2+2\\cdot1&amp;1\\cdot1+2\\cdot1\\\\0\\cdot2+1\\cdot1&amp;0\\cdot1+1\\cdot1\\end{pmatrix}=\\begin{pmatrix}4&amp;3\\\\1&amp;1\\end{pmatrix}.$$</p>\n<p>核对列视角：$Ab_1=\\begin{pmatrix}1&amp;2\\\\0&amp;1\\end{pmatrix}\\begin{pmatrix}2\\\\1\\end{pmatrix}=\\begin{pmatrix}4\\\\1\\end{pmatrix}$，$Ab_2=\\begin{pmatrix}3\\\\1\\end{pmatrix}$，与结果的两列一致。</p>"
+    },
+    {
+      "kind": "check",
+      "title": "即时小检",
+      "items": [
+        {
+          "type": "fill",
+          "prompt": "<p>设 $A=\\begin{pmatrix}1&amp;2\\\\0&amp;1\\end{pmatrix}$，$B=\\begin{pmatrix}1&amp;0\\\\2&amp;1\\end{pmatrix}$，则 $AB=$ ______。</p>",
+          "answer": "<p>$AB=\\begin{pmatrix}5&amp;2\\\\2&amp;1\\end{pmatrix}$。例如左上角为 $1\\cdot1+2\\cdot2=5$。</p>"
+        },
+        {
+          "type": "judge",
+          "prompt": "<p>矩阵乘法一般满足交换律，即对任意同阶方阵 $A,B$ 都有 $AB=BA$。</p>",
+          "answer": "<p>错误。取 $A=\\begin{pmatrix}0&amp;1\\\\0&amp;0\\end{pmatrix}$，$B=\\begin{pmatrix}0&amp;0\\\\1&amp;0\\end{pmatrix}$，则 $AB=\\begin{pmatrix}1&amp;0\\\\0&amp;0\\end{pmatrix}$，而 $BA=\\begin{pmatrix}0&amp;0\\\\0&amp;1\\end{pmatrix}$，二者不相等。</p>"
+        }
+      ]
+    }
+  ]
+}

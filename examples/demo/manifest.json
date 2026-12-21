@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "book": {
+    "title": "向量、矩阵与特征值：线性代数合成演示",
+    "short_title": "线性代数演示",
+    "author": "合成演示作者",
+    "edition": "2026 教学示例版",
+    "language": "zh-CN",
+    "usage_note": "<p>这份课件是随技能一起提供的合成样例，用来演示离线学习页、公式预渲染、题解与拓展内容的交互。示例中的“原书”段落、页码、习题与答案均由演示脚本虚构，不对应任何真实出版教材。</p>\n<p>页面中带 <img src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiIGZpbGw9IiNlNmYzZWIiLz48cGF0aCBkPSJNNyAxMmwzLjIgMy4yTDE3IDguNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMmU3ZDU1IiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9zdmc+\" alt=\"绿色对勾标记\"> 的条目表示编者已完成核对。这类小图以 data 形式直接内嵌；本示例也收录了 PNG、SVG 文件图片，用来检查单页复制后的图片仍可用。</p>\n<p>阅读顺序建议：先看学习目标与内容块，再完成“即时小检”，最后用“节末自测”核对理解；题解默认收起，回答之后再看。</p>",
+    "source_note": "<p>本页面及全部单元内容来自技能目录中的合成示例，作者署名、版本、页码、公式与图形均为演示用途而编写，不代表任何真实教材、出版社或课程。示例目录中的 <code>synthetic-textbook.pdf</code> 同样是自动生成的 PDF，只用于测试检查与提取工具。</p>\n<p>页面中的“原书”标签只用于演示 <code>origin: \"textbook\"</code> 的数据约定；整份示例没有任何真实的原书内容。实际制作课件时，请只处理你有权使用的材料，并如实标注来源。</p>",
+    "notation": [
+      "$\\R$ 表示实数集，$\\N$ 表示自然数集；这两个宏在 <code>manifest.json</code> 的 <code>macros</code> 中定义。",
+      "正文里的 \\$ 会显示为普通的美元符号，而不是公式定界符；例如 \\$12 表示 12 美元。",
+      "矩阵用圆括号包住，如 $\\begin{pmatrix}1&amp;2\\\\3&amp;4\\end{pmatrix}$；向量默认指列向量。"
+    ],
+    "macros": {
+      "\\R": "\\mathbb{R}",
+      "\\N": "\\mathbb{N}"
+    }
+  },
+  "output_dir": "site",
+  "units": [
+    "units/u1-1.json",
+    "units/u1-2a.json",
+    "units/u1-2b.json",
+    "units/u1-review.json",
+    "units/u2-1.json",
+    "units/u-app.json"
+  ]
+}

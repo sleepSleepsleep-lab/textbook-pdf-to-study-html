@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 300" width="440" height="300" role="img" aria-labelledby="vg-title vg-desc">
+  <title id="vg-title">平面向量的线性组合</title>
+  <desc id="vg-desc">以 u 和 v 为邻边的平行四边形说明 x u + y v 的取值区域；虚线标出 u 加 v 的对角线。</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 H 0 V 24" fill="none" stroke="#e5e0d4" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#315b8a"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="440" height="300" rx="12" fill="#fbfaf6"/>
+  <rect x="36" y="22" width="368" height="250" fill="url(#grid)" rx="4"/>
+  <g stroke="#b8c0c9" stroke-width="1.4" fill="none">
+    <line x1="36" y1="232" x2="406" y2="232" marker-end="url(#arrow)"/>
+    <line x1="84" y1="274" x2="84" y2="22" marker-end="url(#arrow)"/>
+  </g>
+  <polygon points="84,232 250,184 346,172 180,220" fill="#d6e8f5" fill-opacity="0.78" stroke="#2d6c9f" stroke-width="2"/>
+  <g fill="none" stroke-width="2.6">
+    <line x1="84" y1="232" x2="250" y2="184" stroke="#b23a48" marker-end="url(#arrow)"/>
+    <line x1="84" y1="232" x2="180" y2="220" stroke="#2e7d55" marker-end="url(#arrow)"/>
+    <line x1="250" y1="184" x2="346" y2="172" stroke="#2e7d55" stroke-dasharray="6 5"/>
+    <line x1="180" y1="220" x2="346" y2="172" stroke="#b23a48" stroke-dasharray="6 5"/>
+  </g>
+  <g font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" fill="#263238">
+    <text x="225" y="204" fill="#b23a48">u</text>
+    <text x="152" y="245" fill="#2e7d55">v</text>
+    <text x="300" y="183" fill="#b23a48">u + v</text>
+    <text x="310" y="261" font-size="13" fill="#607d8b">x u + y v，0 ≤ x, y ≤ 1</text>
+  </g>
+</svg>

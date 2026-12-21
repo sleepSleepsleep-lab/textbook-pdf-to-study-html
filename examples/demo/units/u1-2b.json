@@ -1,0 +1,122 @@
+{
+  "id": "u1-2b",
+  "kind": "split",
+  "number": "1.2（下）",
+  "title": "矩阵运算（下）",
+  "file": "u1-2b-inverse.html",
+  "chapter": {
+    "id": "ch1",
+    "label": "第 1 章",
+    "title": "向量、矩阵与线性方程组",
+    "review_required": true
+  },
+  "part": 2,
+  "parts": 2,
+  "sections": [
+    {
+      "number": "1.2",
+      "title": "矩阵运算与逆矩阵",
+      "printed_pages": "6-7",
+      "pdf_pages": "7-8"
+    }
+  ],
+  "printed_pages": "7-8",
+  "pdf_pages": "8-9",
+  "estimated_minutes": 20,
+  "subtitle": "可逆矩阵、逆矩阵公式与唯一性",
+  "goals": [
+    "理解可逆矩阵与逆矩阵的定义，并会用二阶公式求逆。",
+    "掌握可逆矩阵的逆矩阵唯一这一基本性质。",
+    "能用消去律解释矩阵方程解的讨论。"
+  ],
+  "lead": "<p>承接第 1 部分：矩阵乘法已经建立。本部分转向可逆性，先给出定义与二阶求逆公式，再证明逆矩阵若存在则必唯一。</p>",
+  "blocks": [
+    {
+      "kind": "text",
+      "title": "可逆矩阵与二阶求逆公式",
+      "body": "<p>设 $A$ 为 $n$ 阶方阵。如果存在同阶方阵 $B$ 使 $AB=BA=I$，则称 $A$ 是可逆矩阵，$B$ 是 $A$ 的逆矩阵。对二阶矩阵，只要 $ad-bc\\ne0$，就直接有：</p>\n<p>$$A=\\begin{pmatrix}a&amp;b\\\\c&amp;d\\end{pmatrix},\\qquad A^{-1}=\\frac{1}{ad-bc}\\begin{pmatrix}d&amp;-b\\\\-c&amp;a\\end{pmatrix}.$$</p>\n<p>其中 $ad-bc$ 称为二阶行列式。若 $ad-bc=0$，这个矩阵不可逆。</p>\n<details class=\"inline-note\"><summary>术语提示：单位矩阵 $I$</summary><p>单位矩阵是主对角线全为 $1$、其余元素全为 $0$ 的方阵，满足 $IA=AI=A$。这里的 $I$ 总是与相乘的方阵同阶。</p></details>"
+    },
+    {
+      "kind": "theorem",
+      "title": "逆矩阵的唯一性",
+      "label": "定理 1.3",
+      "origin": "textbook",
+      "printed_pages": "7",
+      "pdf_pages": "8",
+      "body": "<p>若 $A$ 可逆，则它的逆矩阵是唯一的。</p>"
+    },
+    {
+      "kind": "proof",
+      "title": "定理 1.3 的证明",
+      "origin": "textbook",
+      "printed_pages": "7",
+      "pdf_pages": "8",
+      "body": "<p>假设 $B$ 与 $C$ 都是 $A$ 的逆矩阵，则 $AB=BA=I$，$AC=CA=I$。利用结合律，</p>\n<p>$$B=BI=B(AC)=(BA)C=IC=C.$$</p>\n<p>所以逆矩阵如果存在，就必定唯一；今后把它记作 $A^{-1}$。证明中只用到矩阵乘法的结合律和单位矩阵的性质。</p>"
+    },
+    {
+      "kind": "check",
+      "title": "即时小检",
+      "items": [
+        {
+          "type": "judge",
+          "prompt": "<p>任意方阵都可逆。</p>",
+          "answer": "<p>错误。零矩阵不可逆；又如 $\\begin{pmatrix}1&amp;0\\\\0&amp;0\\end{pmatrix}$ 的行列式为 $0$，也不可逆。</p>"
+        },
+        {
+          "type": "fill",
+          "prompt": "<p>矩阵 $\\begin{pmatrix}2&amp;1\\\\1&amp;1\\end{pmatrix}$ 的逆矩阵是 ______。</p>",
+          "answer": "<p>$\\begin{pmatrix}1&amp;-1\\\\-1&amp;2\\end{pmatrix}$。因为 $ad-bc=2\\cdot1-1\\cdot1=1$，套用公式即可。</p>"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "title": "节末自测",
+      "items": [
+        {
+          "type": "choice",
+          "prompt": "<p>矩阵 $A=\\begin{pmatrix}1&amp;2\\\\2&amp;4\\end{pmatrix}$ 是否可逆？</p>",
+          "options": [
+            "可逆，因为 $A$ 是对称矩阵",
+            "不可逆，因为 $\\det A=0$",
+            "可逆，因为 $\\det A=4$",
+            "不可逆，因为 $A$ 不是三角矩阵"
+          ],
+          "answer_source": "原书习题参考答案（合成示例）",
+          "answer": "<p>选 B。$\\det A=1\\cdot4-2\\cdot2=0$，由二阶求逆公式可知 $A$ 不可逆。对称性与可逆性没有必然联系。</p>"
+        },
+        {
+          "type": "choice",
+          "prompt": "<p>设 $A$ 可逆，$B,C$ 为同阶方阵，且 $AB=AC$。下列结论正确的是哪一项？</p>",
+          "options": [
+            "$B=C$",
+            "$B=-C$",
+            "$B=C A$",
+            "无法判断 $B$ 与 $C$ 的关系"
+          ],
+          "answer": "<p>选 A。在 $AB=AC$ 两边左乘 $A^{-1}$，得到 $B=C$。这说明可逆矩阵可以作消去。</p>"
+        }
+      ]
+    },
+    {
+      "kind": "exercise",
+      "title": "教材习题",
+      "label": "习题 1.2",
+      "items": [
+        {
+          "type": "calc",
+          "label": "1.2.1",
+          "prompt": "<p>求 $A=\\begin{pmatrix}1&amp;2\\\\3&amp;4\\end{pmatrix}$ 的逆矩阵。</p>",
+          "answer_source": "原书习题答案（合成示例）",
+          "answer": "<p>$\\det A=4-6=-2\\ne0$，所以 $A^{-1}=\\frac{1}{-2}\\begin{pmatrix}4&amp;-2\\\\-3&amp;1\\end{pmatrix}=\\begin{pmatrix}-2&amp;1\\\\ \\frac32&amp;-\\frac12\\end{pmatrix}$。</p>"
+        },
+        {
+          "type": "thinking",
+          "label": "1.2.2",
+          "prompt": "<p>若 $A,B$ 都是同阶可逆矩阵，证明 $(AB)^{-1}=B^{-1}A^{-1}$。</p>",
+          "answer": "<p>按逆矩阵的定义验证：</p>\n<p>$$(AB)(B^{-1}A^{-1})=A(BB^{-1})A^{-1}=AA^{-1}=I,$$</p>\n<p>同理 $(B^{-1}A^{-1})(AB)=I$。因此 $B^{-1}A^{-1}$ 是 $AB$ 的逆矩阵，由唯一性得到 $(AB)^{-1}=B^{-1}A^{-1}$。</p>"
+        }
+      ]
+    }
+  ]
+}

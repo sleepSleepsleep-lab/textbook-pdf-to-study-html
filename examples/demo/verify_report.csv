@@ -1,0 +1,126 @@
+﻿stage,check,page,viewport,ok,detail
+static,构建报告与验证清单,,,true,构建报告列出 7 个生成页面（索引 1、单元 6）。
+static,HTML 静态审计,index.html,,true,样式 3、脚本 1、初始 .katex 3/3、图片 1 张、ID 15 个、链接 9 个（外链 0 个）、details.sol 0 个。
+static,HTML 静态审计,u1-1-vectors.html,,true,样式 3、脚本 1、初始 .katex 105/105、图片 2 张、ID 39 个、链接 13 个（外链 0 个）、details.sol 6 个。
+static,HTML 静态审计,u1-2a-matrix.html,,true,样式 3、脚本 1、初始 .katex 46/46、图片 0 张、ID 25 个、链接 11 个（外链 0 个）、details.sol 2 个。
+static,HTML 静态审计,u1-2b-inverse.html,,true,样式 3、脚本 1、初始 .katex 57/57、图片 0 张、ID 37 个、链接 13 个（外链 0 个）、details.sol 6 个。
+static,HTML 静态审计,u1-review.html,,true,样式 3、脚本 1、初始 .katex 41/41、图片 0 张、ID 25 个、链接 11 个（外链 0 个）、details.sol 2 个。
+static,HTML 静态审计,u2-1-eigen.html,,true,样式 3、脚本 1、初始 .katex 141/141、图片 0 张、ID 59 个、链接 20 个（外链 0 个）、details.sol 10 个。
+static,HTML 静态审计,u-app-least-squares.html,,true,样式 3、脚本 1、初始 .katex 76/76、图片 0 张、ID 43 个、链接 13 个（外链 0 个）、details.sol 6 个。
+browser,加载与响应式布局,index.html,1440x900,true,无横向溢出；.katex 3/3；图片 1 张完好；无 console 错误、外部或额外资源请求。
+browser,加载与响应式布局,u1-1-vectors.html,1440x900,true,无横向溢出；.katex 105/105；图片 2 张完好；无 console 错误、外部或额外资源请求。
+browser,加载与响应式布局,u1-2a-matrix.html,1440x900,true,无横向溢出；.katex 46/46；图片 0 张完好；无 console 错误、外部或额外资源请求。
+browser,加载与响应式布局,u1-2b-inverse.html,1440x900,true,无横向溢出；.katex 57/57；图片 0 张完好；无 console 错误、外部或额外资源请求。
+browser,加载与响应式布局,u1-review.html,1440x900,true,无横向溢出；.katex 41/41；图片 0 张完好；无 console 错误、外部或额外资源请求。
+browser,加载与响应式布局,u2-1-eigen.html,1440x900,true,无横向溢出；.katex 141/141；图片 0 张完好；无 console 错误、外部或额外资源请求。
+browser,加载与响应式布局,u-app-least-squares.html,1440x900,true,无横向溢出；.katex 76/76；图片 0 张完好；无 console 错误、外部或额外资源请求。
+browser,字号控制与持久化,index.html,1440x900,true,字号 14–40、按钮/快捷键/重置、上下限提示与 disabled 状态、localStorage 持久化及越界钳制均通过。
+browser,答案展开与收起,u1-1-vectors.html,1440x900,true,details.sol 6 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。
+browser,答案展开与收起,u1-2a-matrix.html,1440x900,true,details.sol 2 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。
+browser,答案展开与收起,u1-2b-inverse.html,1440x900,true,details.sol 6 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。
+browser,答案展开与收起,u1-review.html,1440x900,true,details.sol 2 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。
+browser,答案展开与收起,u2-1-eigen.html,1440x900,true,details.sol 10 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。
+browser,答案展开与收起,u-app-least-squares.html,1440x900,true,details.sol 6 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。
+browser,加载与响应式布局,index.html,1024x768,true,无横向溢出；.katex 3/3；图片 1 张完好；无 console 错误、外部或额外资源请求。
+browser,加载与响应式布局,u1-1-vectors.html,1024x768,true,无横向溢出；.katex 105/105；图片 2 张完好；无 console 错误、外部或额外资源请求。
+browser,加载与响应式布局,u1-2a-matrix.html,1024x768,true,无横向溢出；.katex 46/46；图片 0 张完好；无 console 错误、外部或额外资源请求。
+browser,加载与响应式布局,u1-2b-inverse.html,1024x768,true,无横向溢出；.katex 57/57；图片 0 张完好；无 console 错误、外部或额外资源请求。
+browser,加载与响应式布局,u1-review.html,1024x768,true,无横向溢出；.katex 41/41；图片 0 张完好；无 console 错误、外部或额外资源请求。
+browser,加载与响应式布局,u2-1-eigen.html,1024x768,true,无横向溢出；.katex 141/141；图片 0 张完好；无 console 错误、外部或额外资源请求。
+browser,加载与响应式布局,u-app-least-squares.html,1024x768,true,无横向溢出；.katex 76/76；图片 0 张完好；无 console 错误、外部或额外资源请求。
+browser,字号控制与持久化,index.html,1024x768,true,字号 14–40、按钮/快捷键/重置、上下限提示与 disabled 状态、localStorage 持久化及越界钳制均通过。
+browser,答案展开与收起,u1-1-vectors.html,1024x768,true,details.sol 6 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。
+browser,侧栏抽屉,u1-1-vectors.html,1024x768,true,打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。
+browser,答案展开与收起,u1-2a-matrix.html,1024x768,true,details.sol 2 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。
+browser,侧栏抽屉,u1-2a-matrix.html,1024x768,true,打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。
+browser,答案展开与收起,u1-2b-inverse.html,1024x768,true,details.sol 6 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。
+browser,侧栏抽屉,u1-2b-inverse.html,1024x768,true,打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。
+browser,答案展开与收起,u1-review.html,1024x768,true,details.sol 2 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。
+browser,侧栏抽屉,u1-review.html,1024x768,true,打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。
+browser,答案展开与收起,u2-1-eigen.html,1024x768,true,details.sol 10 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。
+browser,侧栏抽屉,u2-1-eigen.html,1024x768,true,打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。
+browser,答案展开与收起,u-app-least-squares.html,1024x768,true,details.sol 6 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。
+browser,侧栏抽屉,u-app-least-squares.html,1024x768,true,打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。
+browser,加载与响应式布局,index.html,768x1024,true,无横向溢出；.katex 3/3；图片 1 张完好；无 console 错误、外部或额外资源请求。
+browser,加载与响应式布局,u1-1-vectors.html,768x1024,true,无横向溢出；.katex 105/105；图片 2 张完好；无 console 错误、外部或额外资源请求。
+browser,加载与响应式布局,u1-2a-matrix.html,768x1024,true,无横向溢出；.katex 46/46；图片 0 张完好；无 console 错误、外部或额外资源请求。
+browser,加载与响应式布局,u1-2b-inverse.html,768x1024,true,无横向溢出；.katex 57/57；图片 0 张完好；无 console 错误、外部或额外资源请求。
+browser,加载与响应式布局,u1-review.html,768x1024,true,无横向溢出；.katex 41/41；图片 0 张完好；无 console 错误、外部或额外资源请求。
+browser,加载与响应式布局,u2-1-eigen.html,768x1024,true,无横向溢出；.katex 141/141；图片 0 张完好；无 console 错误、外部或额外资源请求。
+browser,加载与响应式布局,u-app-least-squares.html,768x1024,true,无横向溢出；.katex 76/76；图片 0 张完好；无 console 错误、外部或额外资源请求。
+browser,字号控制与持久化,index.html,768x1024,true,字号 14–40、按钮/快捷键/重置、上下限提示与 disabled 状态、localStorage 持久化及越界钳制均通过。
+browser,答案展开与收起,u1-1-vectors.html,768x1024,true,details.sol 6 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。
+browser,侧栏抽屉,u1-1-vectors.html,768x1024,true,打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。
+browser,答案展开与收起,u1-2a-matrix.html,768x1024,true,details.sol 2 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。
+browser,侧栏抽屉,u1-2a-matrix.html,768x1024,true,打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。
+browser,答案展开与收起,u1-2b-inverse.html,768x1024,true,details.sol 6 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。
+browser,侧栏抽屉,u1-2b-inverse.html,768x1024,true,打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。
+browser,答案展开与收起,u1-review.html,768x1024,true,details.sol 2 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。
+browser,侧栏抽屉,u1-review.html,768x1024,true,打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。
+browser,答案展开与收起,u2-1-eigen.html,768x1024,true,details.sol 10 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。
+browser,侧栏抽屉,u2-1-eigen.html,768x1024,true,打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。
+browser,答案展开与收起,u-app-least-squares.html,768x1024,true,details.sol 6 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。
+browser,侧栏抽屉,u-app-least-squares.html,768x1024,true,打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。
+browser,加载与响应式布局,index.html,390x844,true,无横向溢出；.katex 3/3；图片 1 张完好；无 console 错误、外部或额外资源请求。 移动端触控目标 11 个均不小于 44×44。
+browser,加载与响应式布局,u1-1-vectors.html,390x844,true,无横向溢出；.katex 105/105；图片 2 张完好；无 console 错误、外部或额外资源请求。 移动端触控目标 16 个均不小于 44×44。
+browser,加载与响应式布局,u1-2a-matrix.html,390x844,true,无横向溢出；.katex 46/46；图片 0 张完好；无 console 错误、外部或额外资源请求。 移动端触控目标 13 个均不小于 44×44。
+browser,加载与响应式布局,u1-2b-inverse.html,390x844,true,无横向溢出；.katex 57/57；图片 0 张完好；无 console 错误、外部或额外资源请求。 移动端触控目标 17 个均不小于 44×44。
+browser,加载与响应式布局,u1-review.html,390x844,true,无横向溢出；.katex 41/41；图片 0 张完好；无 console 错误、外部或额外资源请求。 移动端触控目标 12 个均不小于 44×44。
+browser,加载与响应式布局,u2-1-eigen.html,390x844,true,无横向溢出；.katex 141/141；图片 0 张完好；无 console 错误、外部或额外资源请求。 移动端触控目标 21 个均不小于 44×44。
+browser,加载与响应式布局,u-app-least-squares.html,390x844,true,无横向溢出；.katex 76/76；图片 0 张完好；无 console 错误、外部或额外资源请求。 移动端触控目标 16 个均不小于 44×44。
+browser,字号控制与持久化,index.html,390x844,true,字号 14–40、按钮/快捷键/重置、上下限提示与 disabled 状态、localStorage 持久化及越界钳制均通过。
+browser,答案展开与收起,u1-1-vectors.html,390x844,true,details.sol 6 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。
+browser,侧栏抽屉,u1-1-vectors.html,390x844,true,打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。 抽屉内触控目标均不小于 44×44。
+browser,抽屉遮罩与焦点围栏,u1-1-vectors.html,390x844,true,点击遮罩关闭并恢复焦点；Shift+Tab/Tab 焦点保持在侧栏内并循环；点击 #nav-close 关闭并恢复焦点。
+browser,答案展开与收起,u1-2a-matrix.html,390x844,true,details.sol 2 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。
+browser,侧栏抽屉,u1-2a-matrix.html,390x844,true,打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。 抽屉内触控目标均不小于 44×44。
+browser,抽屉遮罩与焦点围栏,u1-2a-matrix.html,390x844,true,点击遮罩关闭并恢复焦点；Shift+Tab/Tab 焦点保持在侧栏内并循环；点击 #nav-close 关闭并恢复焦点。
+browser,答案展开与收起,u1-2b-inverse.html,390x844,true,details.sol 6 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。
+browser,侧栏抽屉,u1-2b-inverse.html,390x844,true,打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。 抽屉内触控目标均不小于 44×44。
+browser,抽屉遮罩与焦点围栏,u1-2b-inverse.html,390x844,true,点击遮罩关闭并恢复焦点；Shift+Tab/Tab 焦点保持在侧栏内并循环；点击 #nav-close 关闭并恢复焦点。
+browser,答案展开与收起,u1-review.html,390x844,true,details.sol 2 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。
+browser,侧栏抽屉,u1-review.html,390x844,true,打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。 抽屉内触控目标均不小于 44×44。
+browser,抽屉遮罩与焦点围栏,u1-review.html,390x844,true,点击遮罩关闭并恢复焦点；Shift+Tab/Tab 焦点保持在侧栏内并循环；点击 #nav-close 关闭并恢复焦点。
+browser,答案展开与收起,u2-1-eigen.html,390x844,true,details.sol 10 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。
+browser,侧栏抽屉,u2-1-eigen.html,390x844,true,打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。 抽屉内触控目标均不小于 44×44。
+browser,抽屉遮罩与焦点围栏,u2-1-eigen.html,390x844,true,点击遮罩关闭并恢复焦点；Shift+Tab/Tab 焦点保持在侧栏内并循环；点击 #nav-close 关闭并恢复焦点。
+browser,答案展开与收起,u-app-least-squares.html,390x844,true,details.sol 6 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。
+browser,侧栏抽屉,u-app-least-squares.html,390x844,true,打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。 抽屉内触控目标均不小于 44×44。
+browser,抽屉遮罩与焦点围栏,u-app-least-squares.html,390x844,true,点击遮罩关闭并恢复焦点；Shift+Tab/Tab 焦点保持在侧栏内并循环；点击 #nav-close 关闭并恢复焦点。
+browser,加载与响应式布局,index.html,360x720,true,无横向溢出；.katex 3/3；图片 1 张完好；无 console 错误、外部或额外资源请求。 移动端触控目标 11 个均不小于 44×44。
+browser,加载与响应式布局,u1-1-vectors.html,360x720,true,无横向溢出；.katex 105/105；图片 2 张完好；无 console 错误、外部或额外资源请求。 移动端触控目标 16 个均不小于 44×44。
+browser,加载与响应式布局,u1-2a-matrix.html,360x720,true,无横向溢出；.katex 46/46；图片 0 张完好；无 console 错误、外部或额外资源请求。 移动端触控目标 13 个均不小于 44×44。
+browser,加载与响应式布局,u1-2b-inverse.html,360x720,true,无横向溢出；.katex 57/57；图片 0 张完好；无 console 错误、外部或额外资源请求。 移动端触控目标 17 个均不小于 44×44。
+browser,加载与响应式布局,u1-review.html,360x720,true,无横向溢出；.katex 41/41；图片 0 张完好；无 console 错误、外部或额外资源请求。 移动端触控目标 12 个均不小于 44×44。
+browser,加载与响应式布局,u2-1-eigen.html,360x720,true,无横向溢出；.katex 141/141；图片 0 张完好；无 console 错误、外部或额外资源请求。 移动端触控目标 21 个均不小于 44×44。
+browser,加载与响应式布局,u-app-least-squares.html,360x720,true,无横向溢出；.katex 76/76；图片 0 张完好；无 console 错误、外部或额外资源请求。 移动端触控目标 16 个均不小于 44×44。
+browser,字号控制与持久化,index.html,360x720,true,字号 14–40、按钮/快捷键/重置、上下限提示与 disabled 状态、localStorage 持久化及越界钳制均通过。
+browser,答案展开与收起,u1-1-vectors.html,360x720,true,details.sol 6 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。
+browser,侧栏抽屉,u1-1-vectors.html,360x720,true,打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。 抽屉内触控目标均不小于 44×44。
+browser,答案展开与收起,u1-2a-matrix.html,360x720,true,details.sol 2 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。
+browser,侧栏抽屉,u1-2a-matrix.html,360x720,true,打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。 抽屉内触控目标均不小于 44×44。
+browser,答案展开与收起,u1-2b-inverse.html,360x720,true,details.sol 6 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。
+browser,侧栏抽屉,u1-2b-inverse.html,360x720,true,打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。 抽屉内触控目标均不小于 44×44。
+browser,答案展开与收起,u1-review.html,360x720,true,details.sol 2 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。
+browser,侧栏抽屉,u1-review.html,360x720,true,打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。 抽屉内触控目标均不小于 44×44。
+browser,答案展开与收起,u2-1-eigen.html,360x720,true,details.sol 10 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。
+browser,侧栏抽屉,u2-1-eigen.html,360x720,true,打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。 抽屉内触控目标均不小于 44×44。
+browser,答案展开与收起,u-app-least-squares.html,360x720,true,details.sol 6 个；展开/收起均作用于全部答案，aria-pressed/aria-label/title/可见文字同步，非答案 details 状态不变。
+browser,侧栏抽屉,u-app-least-squares.html,360x720,true,打开后 body/nav-open、toggle aria-expanded、dialog/aria-modal、焦点 #nav-close、遮罩、侧栏在视口内；Escape 关闭并恢复焦点。 抽屉内触控目标均不小于 44×44。
+browser,无 JavaScript 降级,index.html,1440x900,true,无 JS 时工具/进度/遮罩/关闭按钮隐藏，主内容与 noscript 提示可见，目录可用、布局无溢出、公式/图可供阅读（details.sol 0 个；details.ext 0 个）。
+browser,无 JavaScript 降级,u1-1-vectors.html,1440x900,true,无 JS 时工具/进度/遮罩/关闭按钮隐藏，主内容与 noscript 提示可见，目录可用、布局无溢出、公式/图可供阅读（details.sol 6 个（首个已展开并收起）；details.ext 1 个（首个已展开并收起））。 侧栏静态显示，窄屏切换不依赖 JS。
+browser,无 JavaScript 降级,u1-2a-matrix.html,1440x900,true,无 JS 时工具/进度/遮罩/关闭按钮隐藏，主内容与 noscript 提示可见，目录可用、布局无溢出、公式/图可供阅读（details.sol 2 个（首个已展开并收起）；details.ext 0 个）。 侧栏静态显示，窄屏切换不依赖 JS。
+browser,无 JavaScript 降级,u1-2b-inverse.html,1440x900,true,无 JS 时工具/进度/遮罩/关闭按钮隐藏，主内容与 noscript 提示可见，目录可用、布局无溢出、公式/图可供阅读（details.sol 6 个（首个已展开并收起）；details.ext 0 个）。 侧栏静态显示，窄屏切换不依赖 JS。
+browser,无 JavaScript 降级,u1-review.html,1440x900,true,无 JS 时工具/进度/遮罩/关闭按钮隐藏，主内容与 noscript 提示可见，目录可用、布局无溢出、公式/图可供阅读（details.sol 2 个（首个已展开并收起）；details.ext 0 个）。 侧栏静态显示，窄屏切换不依赖 JS。
+browser,无 JavaScript 降级,u2-1-eigen.html,1440x900,true,无 JS 时工具/进度/遮罩/关闭按钮隐藏，主内容与 noscript 提示可见，目录可用、布局无溢出、公式/图可供阅读（details.sol 10 个（首个已展开并收起）；details.ext 1 个（首个已展开并收起））。 侧栏静态显示，窄屏切换不依赖 JS。
+browser,无 JavaScript 降级,u-app-least-squares.html,1440x900,true,无 JS 时工具/进度/遮罩/关闭按钮隐藏，主内容与 noscript 提示可见，目录可用、布局无溢出、公式/图可供阅读（details.sol 6 个（首个已展开并收起）；details.ext 1 个（首个已展开并收起））。 侧栏静态显示，窄屏切换不依赖 JS。
+browser,无 JavaScript 降级,index.html,390x844,true,无 JS 时工具/进度/遮罩/关闭按钮隐藏，主内容与 noscript 提示可见，目录可用、布局无溢出、公式/图可供阅读（details.sol 0 个；details.ext 0 个）。
+browser,无 JavaScript 降级,u1-1-vectors.html,390x844,true,无 JS 时工具/进度/遮罩/关闭按钮隐藏，主内容与 noscript 提示可见，目录可用、布局无溢出、公式/图可供阅读（details.sol 6 个（首个已展开并收起）；details.ext 1 个（首个已展开并收起））。 侧栏静态显示，position:static。
+browser,无 JavaScript 降级,u1-2a-matrix.html,390x844,true,无 JS 时工具/进度/遮罩/关闭按钮隐藏，主内容与 noscript 提示可见，目录可用、布局无溢出、公式/图可供阅读（details.sol 2 个（首个已展开并收起）；details.ext 0 个）。 侧栏静态显示，position:static。
+browser,无 JavaScript 降级,u1-2b-inverse.html,390x844,true,无 JS 时工具/进度/遮罩/关闭按钮隐藏，主内容与 noscript 提示可见，目录可用、布局无溢出、公式/图可供阅读（details.sol 6 个（首个已展开并收起）；details.ext 0 个）。 侧栏静态显示，position:static。
+browser,无 JavaScript 降级,u1-review.html,390x844,true,无 JS 时工具/进度/遮罩/关闭按钮隐藏，主内容与 noscript 提示可见，目录可用、布局无溢出、公式/图可供阅读（details.sol 2 个（首个已展开并收起）；details.ext 0 个）。 侧栏静态显示，position:static。
+browser,无 JavaScript 降级,u2-1-eigen.html,390x844,true,无 JS 时工具/进度/遮罩/关闭按钮隐藏，主内容与 noscript 提示可见，目录可用、布局无溢出、公式/图可供阅读（details.sol 10 个（首个已展开并收起）；details.ext 1 个（首个已展开并收起））。 侧栏静态显示，position:static。
+browser,无 JavaScript 降级,u-app-least-squares.html,390x844,true,无 JS 时工具/进度/遮罩/关闭按钮隐藏，主内容与 noscript 提示可见，目录可用、布局无溢出、公式/图可供阅读（details.sol 6 个（首个已展开并收起）；details.ext 1 个（首个已展开并收起））。 侧栏静态显示，position:static。
+browser,单页离线复制,index.html,1440x900,true,仅复制此 HTML 到独立临时目录后：内联 CSS（sticky 顶栏、--fs）、字号 JS（17→18→17）、公式、图片与响应式布局仍正常；无外部请求、额外本地资源请求或 console 错误。
+browser,单页离线复制,u1-1-vectors.html,390x844,true,仅复制此 HTML 到独立临时目录后：内联 CSS（sticky 顶栏、--fs）、字号 JS（17→18→17）、公式、图片与响应式布局仍正常；无外部请求、额外本地资源请求或 console 错误。
+browser,单页离线复制,u1-1-vectors.html,1440x900,true,仅复制此 HTML 到独立临时目录后：内联 CSS（sticky 顶栏、--fs）、字号 JS（17→18→17）、公式、图片与响应式布局仍正常；无外部请求、额外本地资源请求或 console 错误。
