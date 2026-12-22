@@ -185,12 +185,13 @@ stage,check,page,viewport,ok,detail
 | 同内容的临时 runtime 构建完整验收 | 在临时副本中以 `--runtime-math --strict` 构建，再以完整模式验收：6 个单元 7 页、约 3.98 MB；构建退出 0，0 警告；**125 项、0 项失败**、`browser_verified=true`、14 张截图、退出 0（约 326 秒）。该临时构建不是随附演示站点 |
 | `--static-only`（同内容的 runtime 临时构建） | **8/8 通过**，退出 0；报告标明 `static_only=true`、`mode="static-only"`、`browser_ok=null`、`browser_verified=false`；没有启动浏览器，没有截图 |
 | 无 Playwright 环境（演示预渲染站点） | 报告/CSV 仍写出；静态 8/8 通过；另有 1 项“浏览器可用性”失败，合计 9 项中 1 项失败；退出 **2**；`browser_verified=false`、`browser_ok=false`、无截图；`limitations` 明确说明环境不可用 |
+| 用户手动进行的真实手机测试（演示站点） | 用户反馈已完成一轮测试且未发现问题；未记录手机型号、操作系统、浏览器版本、测试步骤与截图。这不属于自动验收，也不是本仓库可复现的测试证据 |
 | 部分配置/输入错误 | 缺失/错误输入、把 `--out`/`--csv`/`--screenshots` 指进站点、`--browser` 路径不存在等代表性场景实测退出 2，且不生成验证报告 |
 
 **未实测或不能从上述结果推定的事项**：
 
 - 没有实测 `--skip-screenshots` 的完整流程；其“不保存截图”的行为来自实现，不能把未保留截图的结果当作已保留截图证据。
-- 没有用有效的显式 `--browser` 指定浏览器跑完整流程；默认启动路径中实际用到了 Playwright 自带的 Chromium。Firefox、Safari/WebKit、真实手机、真实屏幕阅读器均未覆盖。
+- 没有用有效的显式 `--browser` 指定浏览器跑完整流程；默认启动路径中实际用到了 Playwright 自带的 Chromium。Firefox、Safari/WebKit 和真实屏幕阅读器均未覆盖；自动浏览器验收也没有在真实手机上运行（用户手动手机测试的单独反馈见上表）。
 - 没有覆盖所有项目规模、所有 manifest 结构、所有失败分支（例如静态失败后跳过浏览器的流程、所有浏览器交互失败形态）与真实第三方页面；这些行为以源码逻辑为准。演示只有 7 页，不能证明任意页数、公式量、极端题组或极窄设备下的表现。
 - 自动验收不判断数学正确性、题目与答案质量、OCR 准确性、图形几何关系、来源真实性、授权是否充分，也不评价文字是否自然、是否带模板化 AI 腔；这些必须按 [natural-writing.md](natural-writing.md) 与 [manual-review.md](manual-review.md) 复核。浏览器截图只做外观复核依据。
 - 本技能交付时没有真实 tesseract，OCR 仅用模拟命令/失败路径测试；真实扫描教材 OCR 未完成验收。真实教材 PDF、受版权保护内容和真实用户 PDF 均未用于本交付的测试。
