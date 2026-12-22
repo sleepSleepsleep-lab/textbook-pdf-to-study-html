@@ -22,6 +22,7 @@
 textbook-pdf-to-study-html/
 ├── SKILL.md
 ├── README.md
+├── LICENSE
 ├── references/              # 流程、字段、公式、PDF 工具、构建、验证与人工复核
 ├── scripts/                 # 构建、验证与 PDF 处理
 ├── assets/                  # 页面样式、交互脚本、KaTeX 与许可文本
@@ -112,4 +113,7 @@ python scripts/verify_html.py --manifest path/to/manifest.json
 - 用户已在真实手机上完成一轮人工测试，并反馈未发现问题。由于未记录手机型号、操作系统、浏览器版本、操作步骤和截图，这项结果不计入自动验收，也不能作为可复现的仓库测试证据。
 - 未覆盖：真实扫描教材 OCR、Firefox、Safari/WebKit、真实屏幕阅读器，以及所有尺寸和题量的教材。
 - 自动验收只证明受测环境下的结构、交互与离线行为；数学、来源、图形几何、授权和自然表达仍须人工复核。
-- 随附的 KaTeX 0.16.11 及其许可文本位于 [assets/katex/LICENSE](assets/katex/LICENSE)。仓库根目录目前未声明许可证；如需复用、再分发或接受他人贡献，请先确认许可证选择。
+
+## 许可证
+
+除另有说明外，本仓库内容按 [MIT License](LICENSE) 授权。`assets/katex/` 中的 KaTeX 0.16.11 及其许可文本仍遵循其自身许可，见 [assets/katex/LICENSE](assets/katex/LICENSE)。
